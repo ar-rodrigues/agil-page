@@ -1,27 +1,42 @@
 import Link from "next/link";
 import { ArrowLeft, Calendar } from "lucide-react";
-import { getAnalisisList, formatAnalisisDate } from "@/lib/analisis";
+import { notFound } from "next/navigation";
+import { getAnalisisPage, formatAnalisisDate } from "@/lib/analisis";
+import Pagination from "@/components/analisis/Pagination";
 import NavBar from "@/components/landing/NavBar";
 import Footer from "@/components/landing/Footer";
 import styles from "@/components/landing/landing.module.css";
 
 interface Props {
   params: Promise<{ locale: string }>;
+  searchParams: Promise<{ [key: string]: string | string[] | undefined }>;
 }
 
 const TITLE = "Auditorías & Análisis | AGIL";
 const DESCRIPTION =
   "Desgloses técnicos, investigaciones y auditorías de datos públicos elaborados con rigor analítico por AGIL.";
 
-export const metadata = {
-  title: TITLE,
-  description: DESCRIPTION,
-  openGraph: { title: TITLE, description: DESCRIPTION },
-};
-
-export default async function AnalisisIndexPage({ params }: Props) {
+export async function generateMetadata({ params, searchParams }: Props) {
   const { locale } = await params;
-  const articles = getAnalisisList();
+  const current = getAnalisisPage((await searchParams).pagina);
+  const page = current?.page ?? 1;
+  const title = page > 1 ? `Auditorías & Análisis · Página ${page} | AGIL` : TITLE;
+  const basePath = `/${locale}/analisis`;
+
+  return {
+    title,
+    description: DESCRIPTION,
+    alternates: { canonical: page > 1 ? `${basePath}?pagina=${page}` : basePath },
+    openGraph: { title, description: DESCRIPTION },
+  };
+}
+
+export default async function AnalisisIndexPage({ params, searchParams }: Props) {
+  const { locale } = await params;
+  const current = getAnalisisPage((await searchParams).pagina);
+  if (!current) notFound();
+  const { items: articles, page, totalPages, total } = current;
+  const basePath = `/${locale}/analisis`;
 
   return (
     <div className={styles.page}>
@@ -65,15 +80,10 @@ export default async function AnalisisIndexPage({ params }: Props) {
             <div className={styles.analysisGrid} aria-label="Publicaciones">
               {articles.map((post) => (
                 <article key={post.slug} className={styles.analysisCard}>
-                  <Link
-                    href={`/${locale}/analisis/${post.slug}`}
-                    className={styles.analysisCardThumb}
-                    tabIndex={-1}
-                    aria-hidden="true"
-                  >
+                  <div className={styles.analysisCardThumb}>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={post.thumb} alt="" loading="lazy" />
-                  </Link>
+                  </div>
 
                   <div className={styles.analysisCardTop}>
                     <span className={styles.analysisCardTag}>Análisis</span>
@@ -83,7 +93,14 @@ export default async function AnalisisIndexPage({ params }: Props) {
                     </span>
                   </div>
 
-                  <h2 className={styles.analysisCardTitle}>{post.title}</h2>
+                  <h2 className={styles.analysisCardTitle}>
+                    <Link
+                      href={`/${locale}/analisis/${post.slug}`}
+                      className={styles.analysisCardStretched}
+                    >
+                      {post.title}
+                    </Link>
+                  </h2>
 
                   {post.summary && (
                     <p className={styles.analysisCardExcerpt}>{post.summary}</p>
@@ -91,16 +108,20 @@ export default async function AnalisisIndexPage({ params }: Props) {
 
                   <div className={styles.analysisCardFooter}>
                     <span />
-                    <Link
-                      href={`/${locale}/analisis/${post.slug}`}
-                      className={styles.analysisCardLink}
-                    >
+                    <span className={styles.analysisCardLink} aria-hidden="true">
                       Leer publicación
-                    </Link>
+                    </span>
                   </div>
                 </article>
               ))}
             </div>
+          )}
+
+          <Pagination basePath={basePath} page={page} totalPages={totalPages} />
+          {totalPages > 1 && (
+            <p className={styles.paginationSummary}>
+              Página {page} de {totalPages} · {total} publicaciones
+            </p>
           )}
         </div>
       </main>

@@ -1,5 +1,3 @@
-
-<!--kg-card-begin: html-->
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -68,14 +66,15 @@ body {
 /* Portada Oficial (Requisito PDF y Web) */
 .page-cover {
   width: 100%;
-  min-height: 100vh;
+  min-height: 0; /* en web: alto según contenido (en impresión sigue siendo página completa) */
   box-sizing: border-box;
   background: linear-gradient(180deg, #000000 0%, #061102 28%, #122806 58%, #2e590c 82%, #a3e635 100%);
   color: #ffffff;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: 50px 35px;
+  gap: 56px;
+  padding: 50px 35px 40px;
   position: relative;
   page-break-after: always;
   break-after: page;
@@ -190,11 +189,11 @@ body {
 /* Contraportada Oficial */
 .page-back-cover {
   width: 100%;
-  min-height: 100vh;
+  min-height: 0; /* en web: alto según contenido */
   box-sizing: border-box;
   background: linear-gradient(180deg, #000000 0%, #061102 28%, #122806 58%, #2e590c 82%, #a3e635 100%);
   color: #ffffff;
-  padding: 40px 35px;
+  padding: 40px 35px 56px;
   position: relative;
   page-break-before: always;
   break-before: page;
@@ -671,6 +670,19 @@ tbody tr:nth-child(even) {
   }
 }
 </style>
+<style id="agil-embed-mobile">
+@media (max-width:640px){
+  .cover-header,.back-cover-header{flex-wrap:wrap;gap:14px}
+  .cover-logos-row{flex-wrap:wrap;gap:12px;max-width:100%}
+  .cover-logo-img{height:34px;max-width:100%}
+  .cover-tagline{text-align:left}
+  .back-contact-bar{grid-template-columns:1fr}
+  .mobile-date{text-align:left;white-space:normal}
+  .back-contact-bar *{overflow-wrap:anywhere}
+  .mobile-top-bar{flex-wrap:wrap;gap:6px}
+  table{display:block;max-width:100%;overflow-x:auto}
+}
+</style>
 </head>
 <body>
 
@@ -978,4 +990,3 @@ tbody tr:nth-child(even) {
 </body>
 </html>
 
-<!--kg-card-end: html-->

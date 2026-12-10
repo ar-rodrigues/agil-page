@@ -2190,3 +2190,117 @@
 .analysisCard:hover .analysisCardThumb img {
   transform: scale(1.03);
 }
+
+/* Toda la tarjeta de /analisis es clicable: el enlace del título se estira sobre ella */
+.analysisCardStretched {
+  color: inherit;
+  text-decoration: none;
+}
+
+.analysisCardStretched::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: 16px;
+}
+
+.analysisCardStretched:focus-visible {
+  outline: none;
+}
+
+.analysisCardStretched:focus-visible::after {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.analysisCard:has(.analysisCardStretched) {
+  cursor: pointer;
+}
+
+.analysisCard:hover .analysisCardLink {
+  color: var(--gold-light);
+}
+
+/* Paginación de /analisis */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 48px;
+  flex-wrap: wrap;
+}
+
+.paginationPages {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.paginationPage,
+.paginationStep {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid var(--border-light);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+
+.paginationPage {
+  min-width: 40px;
+  padding: 0 12px;
+}
+
+.paginationStep {
+  padding: 0 18px;
+}
+
+a.paginationPage:hover,
+a.paginationStep:hover {
+  border-color: var(--gold);
+  color: var(--gold-light);
+}
+
+.paginationCurrent {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #0a0a0a;
+}
+
+.paginationDisabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.paginationGap {
+  color: var(--muted);
+  padding: 0 4px;
+}
+
+.paginationSummary {
+  margin-top: 14px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media (max-width: 640px) {
+  .pagination {
+    gap: 10px;
+  }
+
+  .paginationStep {
+    padding: 0 14px;
+  }
+}

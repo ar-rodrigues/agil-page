@@ -9,7 +9,8 @@ description: Publicar un nuevo análisis en /analisis a partir de un archivo HTM
    - `index.html`: el informe sin cambios de contenido. Si referencia imágenes u otros archivos locales, cópialos a la misma carpeta y usa rutas relativas.
    - `thumb.jpg` (o `.png`/`.webp`): la miniatura, ~1200 px de ancho y menos de 1 MB.
    - `meta.json`: `{ "title": "...", "date": "AAAA-MM-DD", "summary": "..." }`.
-5. No modifiques nada fuera de `public/analisis/`.
-6. Ejecuta `npm run analisis` y corrige los errores que aparezcan.
-7. Ejecuta `npm run dev` y revisa `http://localhost:3000/es/analisis` y `http://localhost:3000/es/analisis/<slug>`.
-8. Haz commit, sube la rama y abre un Pull Request hacia `main` con el título de la publicación. Espera a que pase la revisión automática "validar" y revisa el enlace de vista previa de Vercel antes de hacer merge.
+5. Revisa el `index.html` contra las reglas de "Diseño del informe" de `AGENTS.md` (centrado, fondo en `html, body`, sin `100vh`, sin rutas locales, responsivo) y ajústalo si hace falta, sin cambiar el contenido.
+6. No modifiques nada fuera de `public/analisis/`.
+7. Ejecuta `npm run analisis` y corrige los errores que aparezcan.
+8. Ejecuta `npm run dev` y revisa `http://localhost:3000/es/analisis` y `http://localhost:3000/es/analisis/<slug>`.
+9. Haz commit, sube la rama y abre un Pull Request hacia `main` con el título de la publicación. Espera a que pase la revisión automática "validar" y revisa el enlace de vista previa de Vercel antes de hacer merge.

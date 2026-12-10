@@ -27,3 +27,14 @@ Reglas:
 - Para retirar una publicación sin borrarla, pon `"draft": true` en su `meta.json`.
 - Antes de terminar, ejecuta `npm run analisis` y corrige cualquier error que muestre.
 - Trabaja en una rama nueva y abre un Pull Request hacia `main`; no hagas push directo a `main`.
+
+## Diseño del informe (para que se vea bien dentro del sitio)
+
+El informe se muestra dentro de la página del sitio, en un marco de ~1300 px de ancho que crece a la altura del contenido, sobre fondo oscuro (#0a0a0a). Para que se vea bien:
+
+- **Centrado y con ancho máximo**: el contenido principal debe ir centrado (`max-width: 1100–1200px; margin: 0 auto;`). Nada de columnas fijas pegadas a la izquierda.
+- **Fondo de página completo**: define el color de fondo en `html, body` (no solo en una tarjeta), para que no queden franjas blancas o de otro color alrededor. Si el diseño es oscuro, usa un fondo oscuro en `body`.
+- **Sin portadas de pantalla completa**: no uses `height: 100vh`, `min-height: 100vh` ni `min-h-screen` en portadas o cierres; dejan huecos enormes. Usa la altura del contenido con `padding` (para PDF, ponlo solo dentro de `@media print`).
+- **Documento limpio**: el archivo empieza con `<!DOCTYPE html>`, con un solo `<html>`, `<head>` y `<body>`; nada antes del DOCTYPE.
+- **Sin rutas de tu computadora**: nada de `file:///`, `C:\...` ni `/home/...`. Imágenes, PDF y CSV van dentro de la carpeta con ruta relativa; los enlaces externos, con URL pública.
+- **Responsivo**: debe verse bien desde 360 px de ancho (celular) sin scroll horizontal. Tablas anchas dentro de un contenedor con `overflow-x: auto`.

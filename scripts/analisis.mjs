@@ -64,6 +64,15 @@ if (fs.existsSync(DIR)) {
     if (!fs.existsSync(htmlPath)) fail(where, "falta index.html.");
     else if (fs.statSync(htmlPath).size > LIMITS.html) {
       fail(where, `index.html pesa ${mb(fs.statSync(htmlPath).size)} (máx. ${mb(LIMITS.html)}). Saca imágenes grandes a archivos aparte.`);
+    } else {
+      const html = fs.readFileSync(htmlPath, "utf8");
+      if (!/^\s*<!doctype html>/i.test(html)) {
+        fail(`${where}/index.html`, "debe empezar con <!DOCTYPE html> (sin nada antes).");
+      }
+      const local = html.match(/file:\/\/[^\s"'<)]*|\b[A-Z]:\\[^\s"'<]*|["'(\s](?:\/home\/|\/Users\/)[^\s"'<)]*/);
+      if (local) {
+        fail(`${where}/index.html`, `contiene una ruta de tu computadora (${local[0].trim().slice(0, 80)}). Copia el archivo a la carpeta y usa una ruta relativa, o usa una URL pública.`);
+      }
     }
 
     const thumb = THUMBS.find((t) => fs.existsSync(path.join(dir, t)));
