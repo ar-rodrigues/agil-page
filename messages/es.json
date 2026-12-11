@@ -1,93 +1,40 @@
 {
   "metadata": {
-    "title": "AGIL | Auditoria & Gestion Inteligente de Lineamientos",
-    "description": "Despacho especializado en auditoria gubernamental, control interno y soluciones tecnologicas de trazabilidad para los tres niveles de gobierno en Mexico."
+    "title": "AGIL | Inteligencia de datos: auditoría, digitalización y estrategia política",
+    "description": "AGIL convierte datos en decisiones: auditoría gubernamental y control interno, digitalización de procesos con ÁGORA e inteligencia electoral con FARO."
   },
   "landing": {
     "nav": {
       "brand": "Auditoría & Gestión\nInteligente de Lineamientos",
       "links": {
-        "services": "Auditoria",
-        "technology": "Tecnologia",
-        "process": "Proceso",
+        "audit": "Auditoría",
+        "digital": "Digitalización",
+        "political": "Inteligencia Política",
         "observatory": "Observatorio",
-        "analysis": "Auditorias & Analisis"
+        "analysis": "Análisis"
       },
-      "cta": "Diagnostico"
+      "cta": "Contacto",
+      "openMenu": "Abrir menú",
+      "closeMenu": "Cerrar menú"
     },
     "hero": {
-      "eyebrow": "Auditoria · Tecnologia · Trazabilidad",
-      "title": {
-        "line1": "Control total.",
-        "emphasis": "Auditoria inteligente.",
-        "line3": "Sin puntos ciegos."
+      "eyebrow": "AGIL · Inteligencia de datos",
+      "subtitle": "Una firma, tres frentes: auditoría del gasto público, digitalización de procesos e inteligencia electoral. Consultoría experta respaldada por plataformas propias que ya puedes usar.",
+      "ctaPrimary": "Conoce nuestras líneas",
+      "ctaSecondary": "Escríbenos por WhatsApp",
+      "verbs": [
+        "Auditamos.",
+        "Digitalizamos.",
+        "Mapeamos el voto."
+      ],
+      "visualLabel": "Vista de nuestras plataformas",
+      "explore": {
+        "hint": "Haz clic para ver más",
+        "tap": "Toca la tarjeta para ver más",
+        "goTo": "Ir a {name}",
+        "show": "Mostrar {name}"
       },
-      "subtitle": "Combinamos expertise en auditoria gubernamental con soluciones tecnologicas de control operativo. De procesos manuales a sistemas auditables y escalables.",
-      "ctaPrimary": "Conoce nuestros servicios",
-      "ctaSecondary": "Diagnostico gratuito",
-      "pillars": {
-        "pillar1": {
-          "label": "Especializacion",
-          "text": "Auditoria gubernamental + Control operativo"
-        },
-        "pillar2": {
-          "label": "Cobertura",
-          "text": "Los tres niveles de gobierno en Mexico"
-        },
-        "pillar3": {
-          "label": "Enfoque",
-          "text": "Trazabilidad · Transparencia · Eficiencia"
-        }
-      },
-      "supportCards": {
-        "card1": {
-          "label": "Trazabilidad total",
-          "title": "Registro auditable de quien, donde y cuando",
-          "sub": "Sin bitacoras de papel · Tiempo real"
-        },
-        "card2": {
-          "label": "Marco normativo",
-          "title": "ASF · SFP · CONAC · 3 niveles de gobierno",
-          "sub": "Federal, Estatal y Municipal"
-        },
-        "card3": {
-          "label": "Modularidad",
-          "title": "Comienza con software, escala a hardware",
-          "sub": "RFID · Barreras vehiculares · Sensores"
-        },
-        "card4": {
-          "label": "Diagnostico",
-          "title": "Sesion de diagnostico tecnico sin costo",
-          "sub": "Agenda tu primera consulta hoy"
-        }
-      }
-    },
-    "services": {
-      "eyebrow": "Servicios de auditoria",
-      "title": "Especializacion al servicio de la gestion publica",
-      "description": "Disenados para el marco normativo mexicano. Cubrimos los tres niveles de gobierno con rigor tecnico y acompanamiento real en cada etapa.",
-      "cards": {
-        "card01": {
-          "number": "01",
-          "title": "Auditoria Gubernamental",
-          "description": "Financiera, de desempeno, de cumplimiento y de obra publica. Revision desde licitacion hasta entrega-recepcion con apego a CONAC."
-        },
-        "card02": {
-          "number": "02",
-          "title": "Gestion Integral de Riesgos",
-          "description": "Matrices de riesgo, protocolos antifraude, ciberseguridad y planes de continuidad operativa alineados al SNA."
-        },
-        "card03": {
-          "number": "03",
-          "title": "Control Interno y Compliance",
-          "description": "Implementacion del modelo COSO bajo disposiciones de la SFP. Manuales de organizacion, codigos de etica y sistemas de denuncia."
-        },
-        "card04": {
-          "number": "04",
-          "title": "Consultoria y Solventacion",
-          "description": "Acompanamiento frente a ASF, ASE y SFP. Expedientes tecnicos, oficios de respuesta y armonizacion contable al CONAC."
-        }
-      }
+      "subtitleShort": "Auditoría, digitalización e inteligencia electoral, con plataformas propias."
     },
     "technology": {
       "eyebrow": "Soluciones tecnologicas",
@@ -116,94 +63,41 @@
     "process": {
       "eyebrow": "Proceso",
       "leftCard": {
-        "title": "Asi trabajamos contigo",
-        "description": "No vendemos soluciones genericas. Adaptamos las herramientas a los flujos especificos de tu institucion desde el primer dia.",
-        "cta": "Iniciar diagnostico"
+        "title": "Así trabajamos contigo",
+        "description": "No vendemos soluciones genéricas. Sea una institución pública, una empresa o una campaña, adaptamos el trabajo a tu realidad desde el primer día.",
+        "cta": "Hablemos"
       },
       "phases": {
         "card01": {
-          "title": "Diagnostico de necesidades",
-          "description": "Analizamos los procesos actuales, identificamos brechas y definimos el alcance de la implementacion sin compromisos."
+          "title": "Diagnóstico",
+          "description": "Entendemos tu situación, revisamos los datos y procesos actuales y definimos el alcance, sin compromiso."
         },
         "card02": {
-          "title": "Configuracion de la plataforma",
-          "description": "Adaptamos los modulos y flujos del sistema a las necesidades concretas de tu organizacion."
+          "title": "Diseño e implementación",
+          "description": "Ejecutamos la auditoría, configuramos la plataforma o armamos el plan de trabajo a la medida de tu organización."
         },
         "card03": {
-          "title": "Capacitacion de usuarios",
-          "description": "Entrenamos a tu equipo para que adopte las herramientas con confianza desde el primer dia."
+          "title": "Capacitación",
+          "description": "Entrenamos a tu equipo para que use las herramientas y los hallazgos con confianza desde el primer día."
         },
         "card04": {
-          "title": "Soporte y escalamiento",
-          "description": "Acompanamos el crecimiento de la solucion e integramos hardware avanzado cuando estes listo."
+          "title": "Acompañamiento",
+          "description": "Damos seguimiento, medimos resultados y escalamos la solución conforme creces."
         }
       }
     },
     "contact": {
       "eyebrow": "Contacto",
-      "title": "¿Listo para gestionar sin puntos ciegos?",
-      "description": "Cuéntanos en qué etapa se encuentra tu institución. Un especialista se pondrá en contacto para coordinar tu sesión de diagnóstico sin costo.",
-      "direct": {
-        "contactLabel": "Contacto directo",
-        "contactValue": "",
-        "phoneLabel": "Teléfono",
-        "phoneValue": "",
-        "emailLabel": "Correo",
-        "emailValue": ""
-      },
-      "form": {
-        "title": "Solicitar diagnostico",
-        "fields": {
-          "fullName": {
-            "label": "Nombre completo",
-            "placeholder": "Maria Gonzalez"
-          },
-          "institution": {
-            "label": "Institucion",
-            "placeholder": "Dependencia o empresa"
-          },
-          "email": {
-            "label": "Correo electronico",
-            "placeholder": "correo@institucion.gob.mx"
-          },
-          "phone": {
-            "label": "Telefono",
-            "placeholder": "222 000 0000"
-          },
-          "orgType": {
-            "label": "Tipo de organizacion"
-          },
-          "interest": {
-            "label": "¿Que te interesa?"
-          },
-          "challenge": {
-            "label": "Desafio principal",
-            "placeholder": "Describe brevemente la situacion de tu institucion..."
-          }
-        },
-        "orgTypeOptions": {
-          "public": "Publico",
-          "private": "Privado"
-        },
-        "interestOptions": {
-          "audit": "Auditoria gubernamental",
-          "technology": "Soluciones tecnologicas",
-          "both": "Ambas"
-        },
-        "submitLabel": "Solicitar diagnostico",
-        "submitLoading": "Enviando...",
-        "successMessage": "✓ Solicitud enviada — te contactaremos pronto",
-        "successSubMessage": "Si requerimos información adicional, te escribiremos por correo para coordinar tu sesión.",
-        "summaryLabel": "Resumen de tu solicitud",
-        "sendAnotherLabel": "Enviar otra solicitud",
-        "validation": {
-          "email": "Ingresa un correo electrónico válido.",
-          "phone": "Ingresa un teléfono con solo números."
-        },
-        "errorHeading": "No pudimos enviar tu solicitud",
-        "errorSubMessage": "Escríbenos a",
-        "contactEmail": "alissonrodrigues.st@gmail.com",
-        "tryAgainLabel": "Intentar de nuevo"
+      "title": "¿Listo para decidir con datos?",
+      "description": "Cuéntanos qué necesitas: una auditoría, digitalizar un proceso o inteligencia para tu campaña. Te respondemos directamente por WhatsApp.",
+      "whatsapp": {
+        "cta": "Escríbenos por WhatsApp",
+        "messages": {
+          "general": "Hola, me gustaría saber más sobre los servicios de AGIL.",
+          "audit": "Hola, me interesa la línea de Auditoría y Control de AGIL.",
+          "digital": "Hola, me interesa digitalizar procesos con AGIL y ÁGORA.",
+          "political": "Hola, me interesa la línea de Inteligencia Política de AGIL y FARO."
+        }
       }
     },
     "observatory": {
@@ -230,6 +124,437 @@
       "brand": "Auditoría & Gestión\nInteligente de Lineamientos",
       "centerLine": "",
       "rightLine": "© 2025 · Ciudad de Mexico, Mexico"
+    },
+    "lines": {
+      "common": {
+        "from": "desde",
+        "free": "Gratis para empezar",
+        "backHome": "Volver al inicio",
+        "contactCta": "Escríbenos por WhatsApp",
+        "consulting": "Consultoría",
+        "platform": "Plataforma",
+        "learnMore": "Conocer la línea",
+        "recommended": "Recomendado",
+        "linesNav": "Líneas de AGIL"
+      },
+      "overview": {
+        "eyebrow": "Tres líneas, una misma base",
+        "title": "Hacemos mucho más que auditar",
+        "description": "Las tres líneas comparten lo mismo: tomar datos dispersos y convertirlos en decisiones. Cada una combina consultoría experta con una plataforma propia."
+      },
+      "audit": {
+        "card": {
+          "audience": "Para gobierno en los 3 niveles",
+          "title": "Auditoría y Control",
+          "description": "Auditoría gubernamental, gestión de riesgos, control interno y solventación de observaciones.",
+          "bullets": [
+            "Auditoría financiera, de desempeño y de obra pública",
+            "Control interno COSO y compliance",
+            "Acompañamiento ante ASF, ASE y SFP"
+          ],
+          "platform": "Observatorio + Análisis"
+        },
+        "hero": {
+          "eyebrow": "Línea 01 · Auditoría y Control",
+          "title": "Auditoría gubernamental sin puntos ciegos",
+          "lead": "Diseñados para el marco normativo mexicano. Cubrimos los tres niveles de gobierno con rigor técnico y acompañamiento real en cada etapa, de la licitación a la entrega-recepción."
+        },
+        "services": {
+          "eyebrow": "Servicios de auditoría",
+          "title": "Especialización al servicio de la gestión pública",
+          "items": [
+            {
+              "title": "Auditoría Gubernamental",
+              "description": "Financiera, de desempeño, de cumplimiento y de obra pública. Revisión desde licitación hasta entrega-recepción con apego a CONAC."
+            },
+            {
+              "title": "Gestión Integral de Riesgos",
+              "description": "Matrices de riesgo, protocolos antifraude, ciberseguridad y planes de continuidad operativa alineados al SNA."
+            },
+            {
+              "title": "Control Interno y Compliance",
+              "description": "Implementación del modelo COSO bajo disposiciones de la SFP. Manuales de organización, códigos de ética y sistemas de denuncia."
+            },
+            {
+              "title": "Consultoría y Solventación",
+              "description": "Acompañamiento frente a ASF, ASE y SFP. Expedientes técnicos, oficios de respuesta y armonización contable al CONAC."
+            }
+          ]
+        },
+        "highlights": [
+          {
+            "label": "Especialización",
+            "text": "Auditoría gubernamental + control operativo"
+          },
+          {
+            "label": "Cobertura",
+            "text": "Los tres niveles de gobierno en México"
+          },
+          {
+            "label": "Enfoque",
+            "text": "Trazabilidad · Transparencia · Eficiencia"
+          }
+        ],
+        "platform": {
+          "eyebrow": "Prueba de lo que hacemos",
+          "name": "Observatorio + Análisis",
+          "tagline": "Auditoría forense sobre datos públicos abiertos",
+          "description": "Aplicamos la misma metodología a bases de datos públicas: tableros interactivos y publicaciones de análisis sobre gasto, contratos y nóminas.",
+          "products": [
+            {
+              "name": "Observatorio de Transparencia",
+              "description": "Tableros interactivos, como la radiografía financiera del INE: $27,820 MDP ejercidos y 125,433 contratos públicos.",
+              "href": "/observatorio",
+              "cta": "Ir al Observatorio"
+            },
+            {
+              "name": "Auditorías & Análisis",
+              "description": "Informes publicados sobre dependencias, alcaldías y organismos, con hallazgos y documentos descargables.",
+              "href": "/analisis",
+              "cta": "Ver publicaciones"
+            }
+          ],
+          "stats": [
+            {
+              "value": "125,433",
+              "label": "contratos públicos auditados"
+            },
+            {
+              "value": "$27,820 MDP",
+              "label": "de gasto del INE analizado"
+            },
+            {
+              "value": "13",
+              "label": "publicaciones de análisis"
+            }
+          ],
+          "cta": "Ir al Observatorio",
+          "ctaSecondary": "Ver publicaciones"
+        }
+      },
+      "digital": {
+        "card": {
+          "audience": "Para empresas e instituciones",
+          "title": "Digitalización de Procesos",
+          "description": "Llevamos tus procesos internos a lo digital: asistencia, tareas, inventarios, atención a clientes e IA sobre tus documentos.",
+          "bullets": [
+            "Diagnóstico y rediseño de procesos",
+            "Agentes de IA y bots de WhatsApp",
+            "Checador, kanban e inventarios"
+          ],
+          "platform": "ÁGORA"
+        },
+        "hero": {
+          "eyebrow": "Línea 02 · Digitalización de Procesos",
+          "title": "Tus procesos, digitales y medibles",
+          "lead": "El problema no es la falta de información: es que no está disponible cuando la necesitas. Rediseñamos tus procesos internos y los llevamos a una plataforma que tu equipo sí usa."
+        },
+        "services": {
+          "eyebrow": "Consultoría",
+          "title": "Te ayudamos a digitalizar, no solo a comprar software",
+          "items": [
+            {
+              "title": "Diagnóstico de procesos",
+              "description": "Mapeamos cómo trabaja hoy tu equipo, encontramos cuellos de botella y priorizamos qué digitalizar primero."
+            },
+            {
+              "title": "Implementación de ÁGORA",
+              "description": "Configuramos módulos, usuarios y flujos para que la plataforma refleje tu operación real."
+            },
+            {
+              "title": "IA sobre tus documentos",
+              "description": "Asistentes que leen tus políticas, contratos y reportes para responder consultas y generar entregables."
+            },
+            {
+              "title": "Capacitación y adopción",
+              "description": "Entrenamos a tu equipo y acompañamos el arranque hasta que la herramienta sea parte del día a día."
+            }
+          ]
+        },
+        "platform": {
+          "eyebrow": "Plataforma",
+          "name": "ÁGORA",
+          "tagline": "Herramientas integradas para la operación, atención y productividad de tu empresa",
+          "description": "Tres soluciones que se contratan por separado y crecen contigo. Precios mensuales en pesos mexicanos.",
+          "url": "https://agora.agilsolutions.lat",
+          "cta": "Conocer ÁGORA",
+          "products": [
+            {
+              "name": "Gestión",
+              "description": "Asistencia, tareas e inventario coordinados. Un asiento da acceso a los tres módulos.",
+              "features": [
+                "Checador: asistencia y turnos",
+                "Kanban: flujos y tareas",
+                "Activos: inventario de equipo"
+              ],
+              "price": "$20",
+              "unit": "MXN / persona / mes"
+            },
+            {
+              "name": "Inteligencia",
+              "description": "Asistente de IA que responde consultas sobre tus documentos y genera entregables.",
+              "features": [
+                "Proyectos con documentos y reportes",
+                "Bases de conocimiento",
+                "Planes Inicial, Pro, Business y Studio"
+              ],
+              "price": "$360",
+              "unit": "MXN / persona / mes"
+            },
+            {
+              "name": "Bots de WhatsApp",
+              "description": "Atención automatizada 24/7 y seguimiento de prospectos.",
+              "features": [
+                "Respuestas con tu información",
+                "De 100 a 1,500 conversaciones al mes",
+                "Planes Básico, Intermedio y Business"
+              ],
+              "price": "$299",
+              "unit": "MXN / bot / mes"
+            }
+          ],
+          "stats": [
+            {
+              "value": "3",
+              "label": "soluciones: Gestión, Inteligencia y Bots"
+            },
+            {
+              "value": "$20",
+              "label": "MXN por persona al mes, desde"
+            },
+            {
+              "value": "24/7",
+              "label": "atención por WhatsApp"
+            }
+          ],
+          "ctaSecondary": "Ver soluciones y precios",
+          "demo": {
+            "sample": "Ilustrativo",
+            "from": "desde",
+            "features": "Incluye",
+            "bots": {
+              "window": "Asistente ÁGORA · WhatsApp",
+              "status": "Respondiendo 24/7",
+              "ask": "Hola, ¿tienen el modelo Pro y cuánto tarda el envío a Monterrey?",
+              "answer": "¡Hola! Sí tenemos el modelo Pro ($780 MXN). El envío a Monterrey llega en 24-48 h. ¿Te lo aparto?",
+              "toast": "Prospecto agendado por WhatsApp",
+              "lead": "Un bot que contesta a tus clientes con la información de tu empresa, a cualquier hora, y te deja listos los prospectos para dar seguimiento."
+            },
+            "intel": {
+              "window": "Asistente de IA · Proveedores",
+              "status": "3 documentos",
+              "ask": "¿Qué contratos vencen este trimestre?",
+              "answer": "Dos: Limpieza Integral (30 jun) y Papelería del Centro (15 ago). Te preparé un resumen en PDF.",
+              "docs": [
+                "contratos-2026.pdf",
+                "proveedores.xlsx",
+                "politicas.docx"
+              ],
+              "lead": "Sube tus documentos y pregúntale a la IA como a un colega: encuentra datos, compara versiones y genera reportes listos para entregar."
+            },
+            "gestion": {
+              "window": "Gestión · Hoy",
+              "status": "12 personas",
+              "checador": "Checador",
+              "entry": "Entrada",
+              "pending": "Pendiente",
+              "cols": [
+                "Por hacer",
+                "En curso",
+                "Listo"
+              ],
+              "toast": "Asistencia registrada · 08:57",
+              "lead": "Asistencia, tareas e inventario en un mismo lugar: sabes quién llegó, qué se está haciendo y dónde está cada equipo."
+            },
+            "free": "Gratis"
+          }
+        },
+        "custom": {
+          "eyebrow": "Soluciones a la medida",
+          "title": "Para instituciones con necesidades específicas"
+        }
+      },
+      "political": {
+        "card": {
+          "audience": "Para partidos, campañas, consultoras y medios",
+          "title": "Inteligencia Política",
+          "description": "Lectura electoral basada en datos y coordinación de equipos en territorio.",
+          "bullets": [
+            "Diagnóstico territorial y estratégico",
+            "Mapa electoral y analista con IA",
+            "Coordinación de brigadas con Campo"
+          ],
+          "platform": "FARO"
+        },
+        "hero": {
+          "eyebrow": "Línea 03 · Inteligencia Política",
+          "title": "Ventaja en el territorio, con datos",
+          "lead": "Inteligencia electoral apartidista para partidos, campañas, consultoras, medios y academia. Datos oficiales del INE y del INEGI, del panorama nacional a la sección electoral."
+        },
+        "services": {
+          "eyebrow": "Consultoría",
+          "title": "Estrategia basada en evidencia",
+          "items": [
+            {
+              "title": "Diagnóstico territorial",
+              "description": "Dónde ganas, dónde pierdes y dónde está en disputa: lectura por entidad, municipio, distrito y sección."
+            },
+            {
+              "title": "Análisis electoral a la medida",
+              "description": "Series históricas, volatilidad y cruces con datos censales bajo un brief de tu equipo."
+            },
+            {
+              "title": "Operación de campo",
+              "description": "Diseñamos la estructura de brigadas, rutas y encuestas, y la ponemos a funcionar en Campo."
+            },
+            {
+              "title": "Capacitación",
+              "description": "Entrenamos a tu equipo para usar el mapa, el analista y Campo en el día a día de la campaña."
+            }
+          ]
+        },
+        "platform": {
+          "eyebrow": "Plataforma",
+          "name": "FARO",
+          "tagline": "Inteligencia electoral de México",
+          "description": "Elecciones federales y locales desde 1994 en una sola plataforma, con IA que responde en segundos.",
+          "url": "https://faro.agilsolutions.lat",
+          "cta": "Probar FARO gratis",
+          "products": [
+            {
+              "name": "Mapa electoral",
+              "description": "Del panorama nacional a tu sección electoral, con resultados, demografía y tendencias.",
+              "features": [
+                "174,000 secciones electorales",
+                "Series desde 1994",
+                "Cruces con datos del INEGI"
+              ],
+              "price": "free"
+            },
+            {
+              "name": "Analista con IA",
+              "description": "Pregunta en lenguaje natural y recibe tablas y gráficas basadas en datos oficiales.",
+              "features": [
+                "«¿Cómo votó Jalisco en 2024?»",
+                "Consulta también por WhatsApp",
+                "Fuente citada en cada respuesta"
+              ],
+              "price": "free"
+            },
+            {
+              "name": "Campo",
+              "description": "Organiza al personal de tu campaña en territorio: check-in, rutas, fotos y encuestas.",
+              "features": [
+                "Check-in con GPS por jornada",
+                "Encuestas y paradas con foto",
+                "Validación de credencial INE"
+              ],
+              "price": "$39",
+              "unit": "MXN / brigadista / mes"
+            }
+          ],
+          "stats": [
+            {
+              "value": "174,000",
+              "label": "secciones electorales"
+            },
+            {
+              "value": "1994",
+              "label": "elecciones desde ese año"
+            },
+            {
+              "value": "IA",
+              "label": "analista que responde en segundos"
+            }
+          ],
+          "ctaSecondary": "Ver planes de Campo",
+          "demo": {
+            "sample": "Ilustrativo",
+            "from": "desde",
+            "free": "Gratis",
+            "features": "Incluye",
+            "map": {
+              "window": "Mapa electoral · Nacional",
+              "section": "Sección 1432 · Guadalajara",
+              "turnout": "Participación",
+              "nominal": "Lista nominal",
+              "legend": [
+                "Alta",
+                "Media",
+                "Baja"
+              ],
+              "lead": "Explora los resultados de cada elección desde 1994, del país completo hasta tu sección, y crúzalos con datos del INEGI para ver dónde estás fuerte y dónde no."
+            },
+            "analyst": {
+              "window": "Analista FARO",
+              "status": "IA con datos oficiales",
+              "ask": "¿Cómo votó Jalisco en 2024?",
+              "answer": "Resultados de la elección de gubernatura en Jalisco, 2024:",
+              "rows": [
+                [
+                  "Coalición A",
+                  "44%"
+                ],
+                [
+                  "Partido B",
+                  "31%"
+                ],
+                [
+                  "Partido C",
+                  "18%"
+                ]
+              ],
+              "source": "Fuente: INE · cómputos distritales",
+              "lead": "Escribe tu pregunta como se la harías a un analista y recibe en segundos la tabla o la gráfica, con la fuente oficial citada. También funciona por WhatsApp."
+            },
+            "field": {
+              "window": "Campo · Jornada de hoy",
+              "status": "24 brigadistas",
+              "checkin": "Check-in",
+              "surveys": "Encuestas",
+              "stops": "Paradas con foto",
+              "toast": "Check-in con GPS · 08:12",
+              "lead": "Coordina a tus brigadistas en territorio: quién llegó y dónde, qué rutas cubrieron, fotos de cada visita y encuestas levantadas en tiempo real."
+            }
+          }
+        },
+        "plans": {
+          "eyebrow": "Planes de Campo",
+          "title": "Elige el plan para tu brigada",
+          "description": "Precio por brigadista al mes. Cada plan incluye al anterior.",
+          "items": [
+            {
+              "name": "Presencia",
+              "description": "Quién llegó, cuándo y dónde, con GPS.",
+              "price": "$39"
+            },
+            {
+              "name": "Campo",
+              "description": "Presencia + encuestas durante la jornada.",
+              "price": "$79"
+            },
+            {
+              "name": "Evidencia",
+              "description": "Campo + ruta, paradas y foto de cada visita.",
+              "price": "$149"
+            },
+            {
+              "name": "Auditoría completa",
+              "description": "Evidencia + validación de credencial INE con alertas automáticas.",
+              "price": "$299",
+              "recommended": true
+            }
+          ],
+          "note": "Entre más brigadistas, menor el precio por usuario.",
+          "footnote": "Precios en pesos mexicanos, más IVA. Contrato mínimo de 20 usuarios.",
+          "cta": "Solicitar cotización"
+        }
+      },
+      "platforms": {
+        "eyebrow": "Plataformas propias",
+        "title": "Tecnología que ya puedes usar",
+        "description": "No solo recomendamos herramientas: construimos y operamos las nuestras. Úsalas por tu cuenta o con nuestro acompañamiento."
+      }
     }
   }
 }

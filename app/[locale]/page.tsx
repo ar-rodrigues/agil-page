@@ -2,10 +2,11 @@ import NavBar from "@/components/landing/NavBar";
 import ContactSection from "@/components/landing/ContactSection";
 import Footer from "@/components/landing/Footer";
 import HeroSection from "@/components/landing/HeroSection";
+import LinesSection from "@/components/landing/LinesSection";
+import PlatformsSection from "@/components/landing/PlatformsSection";
 import ProcessSection from "@/components/landing/ProcessSection";
-import ServicesSection from "@/components/landing/ServicesSection";
 import ObservatorySection from "@/components/landing/ObservatorySection";
-import TechnologySection from "@/components/landing/TechnologySection";
+import ScrollReveal from "@/components/landing/ScrollReveal";
 
 import styles from "@/components/landing/landing.module.css";
 
@@ -15,13 +16,14 @@ export default async function Home() {
       <NavBar />
       <main>
         <HeroSection />
-        <ServicesSection />
-        <TechnologySection />
-        <ProcessSection />
+        <LinesSection />
+        <PlatformsSection />
         <ObservatorySection />
+        <ProcessSection />
         <ContactSection />
       </main>
       <Footer />
+      <ScrollReveal />
     </div>
   );
 }

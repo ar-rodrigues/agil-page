@@ -1,93 +1,40 @@
 {
   "metadata": {
-    "title": "AGIL | Auditoria & Gestion Inteligente de Lineamientos",
-    "description": "Specialized firm in government auditing, internal control, and traceability technology solutions for all three levels of government in Mexico."
+    "title": "AGIL | Data intelligence: auditing, digitalization and political strategy",
+    "description": "AGIL turns data into decisions: government auditing and internal control, process digitalization with ÁGORA and electoral intelligence with FARO."
   },
   "landing": {
     "nav": {
       "brand": "Auditoría & Gestión\nInteligente de Lineamientos",
       "links": {
-        "services": "Auditing",
-        "technology": "Technology",
-        "process": "Process",
+        "audit": "Auditing",
+        "digital": "Digitalization",
+        "political": "Political Intelligence",
         "observatory": "Observatory",
-        "analysis": "Audits & Analysis"
+        "analysis": "Analysis"
       },
-      "cta": "Diagnosis"
+      "cta": "Contact",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu"
     },
     "hero": {
-      "eyebrow": "Audit · Technology · Traceability",
-      "title": {
-        "line1": "Full control.",
-        "emphasis": "Smart auditing.",
-        "line3": "No blind spots."
+      "eyebrow": "AGIL · Data intelligence",
+      "subtitle": "One firm, three fronts: public spending audits, process digitalization and electoral intelligence. Expert consulting backed by platforms of our own that you can use today.",
+      "ctaPrimary": "Explore our practices",
+      "ctaSecondary": "Message us on WhatsApp",
+      "verbs": [
+        "We audit.",
+        "We digitalize.",
+        "We map the vote."
+      ],
+      "visualLabel": "Preview of our platforms",
+      "explore": {
+        "hint": "Click to learn more",
+        "tap": "Tap the card to learn more",
+        "goTo": "Go to {name}",
+        "show": "Show {name}"
       },
-      "subtitle": "We combine expertise in government auditing with technology solutions for operational control. From manual processes to auditable and scalable systems.",
-      "ctaPrimary": "Explore our services",
-      "ctaSecondary": "Free diagnosis",
-      "pillars": {
-        "pillar1": {
-          "label": "Specialization",
-          "text": "Government auditing + Operational control"
-        },
-        "pillar2": {
-          "label": "Coverage",
-          "text": "All three levels of government in Mexico"
-        },
-        "pillar3": {
-          "label": "Focus",
-          "text": "Traceability · Transparency · Efficiency"
-        }
-      },
-      "supportCards": {
-        "card1": {
-          "label": "Total traceability",
-          "title": "An auditable record of who, where, and when",
-          "sub": "No paper logbooks · Real time"
-        },
-        "card2": {
-          "label": "Regulatory framework",
-          "title": "ASF · SFP · CONAC · 3 levels of government",
-          "sub": "Federal, State, and Municipal"
-        },
-        "card3": {
-          "label": "Modularity",
-          "title": "Start with software, scale to hardware",
-          "sub": "RFID · Vehicle barriers · Sensors"
-        },
-        "card4": {
-          "label": "Diagnosis",
-          "title": "A technical diagnosis session at no cost",
-          "sub": "Schedule your first consultation today"
-        }
-      }
-    },
-    "services": {
-      "eyebrow": "Audit services",
-      "title": "Expertise for public management",
-      "description": "Designed for Mexico's regulatory framework. We cover all three levels of government with technical rigor and real support at every stage.",
-      "cards": {
-        "card01": {
-          "number": "01",
-          "title": "Government Auditing",
-          "description": "Financial, performance, compliance, and public works auditing. Review from bidding to handover-reception with strict alignment to CONAC."
-        },
-        "card02": {
-          "number": "02",
-          "title": "Comprehensive Risk Management",
-          "description": "Risk matrices, anti-fraud protocols, cybersecurity, and business continuity plans aligned with the SNA."
-        },
-        "card03": {
-          "number": "03",
-          "title": "Internal Control & Compliance",
-          "description": "Implementation of the COSO model under SFP requirements. Organization manuals, codes of ethics, and reporting/complaint systems."
-        },
-        "card04": {
-          "number": "04",
-          "title": "Advisory & Settlement Support",
-          "description": "Guidance against ASF, ASE, and SFP. Technical files, response letters, and accounting harmonization aligned to CONAC."
-        }
-      }
+      "subtitleShort": "Audits, digitalization and electoral intelligence, backed by our own platforms."
     },
     "technology": {
       "eyebrow": "Technology solutions",
@@ -117,93 +64,40 @@
       "eyebrow": "Process",
       "leftCard": {
         "title": "How we work with you",
-        "description": "We don't sell generic solutions. We adapt the tools to your institution's specific workflows from day one.",
-        "cta": "Start diagnosis"
+        "description": "We don't sell generic solutions. Whether you are a public institution, a company or a campaign, we adapt the work to your reality from day one.",
+        "cta": "Let's talk"
       },
       "phases": {
         "card01": {
-          "title": "Needs diagnosis",
-          "description": "We analyze current processes, identify gaps, and define the implementation scope without compromises."
+          "title": "Diagnosis",
+          "description": "We understand your situation, review your current data and processes, and define the scope, with no commitment."
         },
         "card02": {
-          "title": "Platform configuration",
-          "description": "We adapt system modules and workflows to your organization's specific needs."
+          "title": "Design & implementation",
+          "description": "We run the audit, configure the platform or build the work plan tailored to your organization."
         },
         "card03": {
-          "title": "User training",
-          "description": "We train your team so they adopt the tools with confidence from day one."
+          "title": "Training",
+          "description": "We train your team to use the tools and the findings with confidence from day one."
         },
         "card04": {
-          "title": "Support & scaling",
-          "description": "We support solution growth and integrate advanced hardware when you're ready."
+          "title": "Ongoing support",
+          "description": "We follow up, measure results and scale the solution as you grow."
         }
       }
     },
     "contact": {
       "eyebrow": "Contact",
-      "title": "Ready to manage without blind spots?",
-      "description": "Tell us which stage your institution is in. A specialist will get in touch to coordinate your free diagnosis session.",
-      "direct": {
-        "contactLabel": "Direct contact",
-        "contactValue": "",
-        "phoneLabel": "Phone",
-        "phoneValue": "",
-        "emailLabel": "Email",
-        "emailValue": ""
-      },
-      "form": {
-        "title": "Request diagnosis",
-        "fields": {
-          "fullName": {
-            "label": "Full name",
-            "placeholder": "Maria Gonzalez"
-          },
-          "institution": {
-            "label": "Institution",
-            "placeholder": "Government department or company"
-          },
-          "email": {
-            "label": "Email address",
-            "placeholder": "correo@institucion.gob.mx"
-          },
-          "phone": {
-            "label": "Phone",
-            "placeholder": "222 000 0000"
-          },
-          "orgType": {
-            "label": "Organization type"
-          },
-          "interest": {
-            "label": "What are you interested in?"
-          },
-          "challenge": {
-            "label": "Main challenge",
-            "placeholder": "Briefly describe your institution's situation..."
-          }
-        },
-        "orgTypeOptions": {
-          "public": "Public",
-          "private": "Private"
-        },
-        "interestOptions": {
-          "audit": "Government auditing",
-          "technology": "Technology solutions",
-          "both": "Both"
-        },
-        "submitLabel": "Request diagnosis",
-        "submitLoading": "Sending...",
-        "successMessage": "✓ Request sent — we’ll contact you soon",
-        "successSubMessage": "If we need additional details, we’ll email you to coordinate your session.",
-        "summaryLabel": "Request summary",
-        "sendAnotherLabel": "Send another request",
-        "validation": {
-          "email": "Enter a valid email address.",
-          "phone": "Enter a phone number with digits only."
-        },
-        "errorHeading": "We couldn’t send your request",
-        "errorSubMessage": "Email us at",
-        "contactEmail": "alissonrodrigues.st@gmail.com",
-        "tryAgainLabel": "Try again"
+      "title": "Ready to decide with data?",
+      "description": "Tell us what you need: an audit, a digitalized process or intelligence for your campaign. We reply directly on WhatsApp.",
+      "whatsapp": {
+        "cta": "Message us on WhatsApp",
+        "messages": {
+          "general": "Hi, I'd like to know more about AGIL's services.",
+          "audit": "Hi, I'm interested in AGIL's Auditing & Control practice.",
+          "digital": "Hi, I'm interested in digitalizing processes with AGIL and ÁGORA.",
+          "political": "Hi, I'm interested in AGIL's Political Intelligence practice and FARO."
+        }
       }
     },
     "observatory": {
@@ -230,6 +124,437 @@
       "brand": "Auditoría & Gestión\nInteligente de Lineamientos",
       "centerLine": "",
       "rightLine": "© 2025 · Ciudad de Mexico, Mexico"
+    },
+    "lines": {
+      "common": {
+        "from": "from",
+        "free": "Free to start",
+        "backHome": "Back to home",
+        "contactCta": "Message us on WhatsApp",
+        "consulting": "Consulting",
+        "platform": "Platform",
+        "learnMore": "Explore this practice",
+        "recommended": "Recommended",
+        "linesNav": "AGIL practices"
+      },
+      "overview": {
+        "eyebrow": "Three practices, one foundation",
+        "title": "We do much more than auditing",
+        "description": "All three practices share the same core: turning scattered data into decisions. Each one combines expert consulting with a platform of our own."
+      },
+      "audit": {
+        "card": {
+          "audience": "For government at all 3 levels",
+          "title": "Auditing & Control",
+          "description": "Government auditing, risk management, internal control and response to audit findings.",
+          "bullets": [
+            "Financial, performance and public works audits",
+            "COSO internal control and compliance",
+            "Support before the ASF, ASE and SFP"
+          ],
+          "platform": "Observatory + Analysis"
+        },
+        "hero": {
+          "eyebrow": "Practice 01 · Auditing & Control",
+          "title": "Government auditing without blind spots",
+          "lead": "Designed for Mexico's regulatory framework. We cover all three levels of government with technical rigor and real support at every stage, from bidding to handover."
+        },
+        "services": {
+          "eyebrow": "Audit services",
+          "title": "Expertise for public management",
+          "items": [
+            {
+              "title": "Government Auditing",
+              "description": "Financial, performance, compliance, and public works auditing. Review from bidding to handover-reception with strict alignment to CONAC."
+            },
+            {
+              "title": "Comprehensive Risk Management",
+              "description": "Risk matrices, anti-fraud protocols, cybersecurity, and business continuity plans aligned with the SNA."
+            },
+            {
+              "title": "Internal Control & Compliance",
+              "description": "Implementation of the COSO model under SFP requirements. Organization manuals, codes of ethics, and reporting/complaint systems."
+            },
+            {
+              "title": "Advisory & Settlement Support",
+              "description": "Guidance before the ASF, ASE, and SFP. Technical files, response letters, and accounting harmonization aligned to CONAC."
+            }
+          ]
+        },
+        "highlights": [
+          {
+            "label": "Specialization",
+            "text": "Government auditing + operational control"
+          },
+          {
+            "label": "Coverage",
+            "text": "All three levels of government in Mexico"
+          },
+          {
+            "label": "Focus",
+            "text": "Traceability · Transparency · Efficiency"
+          }
+        ],
+        "platform": {
+          "eyebrow": "Proof of our work",
+          "name": "Observatory + Analysis",
+          "tagline": "Forensic auditing on open public data",
+          "description": "We apply the same methodology to public datasets: interactive dashboards and analysis reports on spending, contracts and payrolls.",
+          "products": [
+            {
+              "name": "Transparency Observatory",
+              "description": "Interactive dashboards, such as the INE financial X-ray: MXN 27.8 billion spent and 125,433 public contracts.",
+              "href": "/observatorio",
+              "cta": "Go to the Observatory"
+            },
+            {
+              "name": "Audits & Analysis",
+              "description": "Published reports on agencies, boroughs and public bodies, with findings and downloadable documents.",
+              "href": "/analisis",
+              "cta": "See publications"
+            }
+          ],
+          "stats": [
+            {
+              "value": "125,433",
+              "label": "public contracts audited"
+            },
+            {
+              "value": "MXN 27.8 bn",
+              "label": "of INE spending analyzed"
+            },
+            {
+              "value": "13",
+              "label": "analysis reports"
+            }
+          ],
+          "cta": "Go to the Observatory",
+          "ctaSecondary": "See publications"
+        }
+      },
+      "digital": {
+        "card": {
+          "audience": "For companies and institutions",
+          "title": "Process Digitalization",
+          "description": "We take your internal processes digital: attendance, tasks, inventory, customer service and AI over your documents.",
+          "bullets": [
+            "Process diagnosis and redesign",
+            "AI agents and WhatsApp bots",
+            "Time clock, kanban and inventory"
+          ],
+          "platform": "ÁGORA"
+        },
+        "hero": {
+          "eyebrow": "Practice 02 · Process Digitalization",
+          "title": "Your processes, digital and measurable",
+          "lead": "The problem isn't a lack of information: it's that it isn't available when you need it. We redesign your internal processes and move them to a platform your team actually uses."
+        },
+        "services": {
+          "eyebrow": "Consulting",
+          "title": "We help you digitalize, not just buy software",
+          "items": [
+            {
+              "title": "Process diagnosis",
+              "description": "We map how your team works today, find bottlenecks and prioritize what to digitalize first."
+            },
+            {
+              "title": "ÁGORA implementation",
+              "description": "We configure modules, users and workflows so the platform reflects your real operation."
+            },
+            {
+              "title": "AI over your documents",
+              "description": "Assistants that read your policies, contracts and reports to answer questions and produce deliverables."
+            },
+            {
+              "title": "Training and adoption",
+              "description": "We train your team and support the rollout until the tool is part of everyday work."
+            }
+          ]
+        },
+        "platform": {
+          "eyebrow": "Platform",
+          "name": "ÁGORA",
+          "tagline": "Integrated tools for your company's operations, service and productivity",
+          "description": "Three solutions you can subscribe to separately, growing with you. Monthly prices in Mexican pesos.",
+          "url": "https://agora.agilsolutions.lat",
+          "cta": "Explore ÁGORA",
+          "products": [
+            {
+              "name": "Operations",
+              "description": "Attendance, tasks and inventory, coordinated. One seat unlocks all three modules.",
+              "features": [
+                "Time clock: attendance and shifts",
+                "Kanban: workflows and tasks",
+                "Assets: equipment inventory"
+              ],
+              "price": "$20",
+              "unit": "MXN / person / month"
+            },
+            {
+              "name": "Intelligence",
+              "description": "AI assistant that answers questions about your documents and produces deliverables.",
+              "features": [
+                "Projects with documents and reports",
+                "Knowledge bases",
+                "Starter, Pro, Business and Studio plans"
+              ],
+              "price": "$360",
+              "unit": "MXN / person / month"
+            },
+            {
+              "name": "WhatsApp Bots",
+              "description": "Automated 24/7 customer service and lead follow-up.",
+              "features": [
+                "Answers from your own information",
+                "100 to 1,500 conversations a month",
+                "Basic, Intermediate and Business plans"
+              ],
+              "price": "$299",
+              "unit": "MXN / bot / month"
+            }
+          ],
+          "stats": [
+            {
+              "value": "3",
+              "label": "solutions: Operations, Intelligence and Bots"
+            },
+            {
+              "value": "$20",
+              "label": "MXN per person per month, from"
+            },
+            {
+              "value": "24/7",
+              "label": "customer service on WhatsApp"
+            }
+          ],
+          "ctaSecondary": "See solutions and prices",
+          "demo": {
+            "sample": "Illustrative",
+            "from": "from",
+            "features": "Includes",
+            "bots": {
+              "window": "ÁGORA Assistant · WhatsApp",
+              "status": "Answering 24/7",
+              "ask": "Hi, do you have the Pro model and how long is shipping to Monterrey?",
+              "answer": "Hi! Yes, the Pro model is in stock ($780 MXN). Shipping to Monterrey takes 24-48 h. Shall I reserve one?",
+              "toast": "Lead booked via WhatsApp",
+              "lead": "A bot that answers your customers with your company's information, at any hour, and hands you qualified leads to follow up."
+            },
+            "intel": {
+              "window": "AI Assistant · Suppliers",
+              "status": "3 documents",
+              "ask": "Which contracts expire this quarter?",
+              "answer": "Two: Limpieza Integral (Jun 30) and Papelería del Centro (Aug 15). I've prepared a PDF summary.",
+              "docs": [
+                "contracts-2026.pdf",
+                "suppliers.xlsx",
+                "policies.docx"
+              ],
+              "lead": "Upload your documents and ask the AI like a colleague: it finds data, compares versions and produces ready-to-deliver reports."
+            },
+            "gestion": {
+              "window": "Management · Today",
+              "status": "12 people",
+              "checador": "Time clock",
+              "entry": "In",
+              "pending": "Pending",
+              "cols": [
+                "To do",
+                "Doing",
+                "Done"
+              ],
+              "toast": "Check-in recorded · 08:57",
+              "lead": "Attendance, tasks and inventory in one place: know who arrived, what's in progress and where every asset is."
+            },
+            "free": "Free"
+          }
+        },
+        "custom": {
+          "eyebrow": "Tailored solutions",
+          "title": "For institutions with specific needs"
+        }
+      },
+      "political": {
+        "card": {
+          "audience": "For parties, campaigns, consultancies and media",
+          "title": "Political Intelligence",
+          "description": "Data-driven electoral insight and coordination of field teams.",
+          "bullets": [
+            "Territorial and strategic diagnosis",
+            "Electoral map and AI analyst",
+            "Field team coordination with Campo"
+          ],
+          "platform": "FARO"
+        },
+        "hero": {
+          "eyebrow": "Practice 03 · Political Intelligence",
+          "title": "An edge on the ground, backed by data",
+          "lead": "Non-partisan electoral intelligence for parties, campaigns, consultancies, media and academia. Official INE and INEGI data, from the national picture down to the precinct."
+        },
+        "services": {
+          "eyebrow": "Consulting",
+          "title": "Evidence-based strategy",
+          "items": [
+            {
+              "title": "Territorial diagnosis",
+              "description": "Where you win, where you lose and what is in play: insight by state, municipality, district and precinct."
+            },
+            {
+              "title": "Custom electoral analysis",
+              "description": "Historical series, volatility and census cross-analysis, built to your team's brief."
+            },
+            {
+              "title": "Field operations",
+              "description": "We design the structure of canvassing teams, routes and surveys, and run it on Campo."
+            },
+            {
+              "title": "Training",
+              "description": "We train your team to use the map, the analyst and Campo in the day-to-day of the campaign."
+            }
+          ]
+        },
+        "platform": {
+          "eyebrow": "Platform",
+          "name": "FARO",
+          "tagline": "Electoral intelligence for Mexico",
+          "description": "Federal and local elections since 1994 in a single platform, with AI that answers in seconds.",
+          "url": "https://faro.agilsolutions.lat",
+          "cta": "Try FARO for free",
+          "products": [
+            {
+              "name": "Electoral map",
+              "description": "From the national picture down to your precinct, with results, demographics and trends.",
+              "features": [
+                "174,000 electoral precincts",
+                "Series since 1994",
+                "Cross-analysis with INEGI data"
+              ],
+              "price": "free"
+            },
+            {
+              "name": "AI analyst",
+              "description": "Ask in plain language and get tables and charts based on official data.",
+              "features": [
+                "“How did Jalisco vote in 2024?”",
+                "Also available on WhatsApp",
+                "Source cited in every answer"
+              ],
+              "price": "free"
+            },
+            {
+              "name": "Campo",
+              "description": "Organize your campaign staff on the ground: check-ins, routes, photos and surveys.",
+              "features": [
+                "GPS check-in per shift",
+                "Surveys and stops with photos",
+                "Voter ID (INE) validation"
+              ],
+              "price": "$39",
+              "unit": "MXN / canvasser / month"
+            }
+          ],
+          "stats": [
+            {
+              "value": "174,000",
+              "label": "electoral precincts"
+            },
+            {
+              "value": "1994",
+              "label": "elections since that year"
+            },
+            {
+              "value": "AI",
+              "label": "analyst that answers in seconds"
+            }
+          ],
+          "ctaSecondary": "See Campo plans",
+          "demo": {
+            "sample": "Illustrative",
+            "from": "from",
+            "free": "Free",
+            "features": "Includes",
+            "map": {
+              "window": "Electoral map · National",
+              "section": "Section 1432 · Guadalajara",
+              "turnout": "Turnout",
+              "nominal": "Registered voters",
+              "legend": [
+                "High",
+                "Medium",
+                "Low"
+              ],
+              "lead": "Explore the results of every election since 1994, from the whole country down to your section, and cross them with INEGI data to see where you are strong and where you are not."
+            },
+            "analyst": {
+              "window": "FARO Analyst",
+              "status": "AI on official data",
+              "ask": "How did Jalisco vote in 2024?",
+              "answer": "Results of the 2024 Jalisco governor election:",
+              "rows": [
+                [
+                  "Coalition A",
+                  "44%"
+                ],
+                [
+                  "Party B",
+                  "31%"
+                ],
+                [
+                  "Party C",
+                  "18%"
+                ]
+              ],
+              "source": "Source: INE · district counts",
+              "lead": "Ask your question the way you would ask an analyst and get the table or chart in seconds, with the official source cited. It also works over WhatsApp."
+            },
+            "field": {
+              "window": "Campo · Today's shift",
+              "status": "24 field workers",
+              "checkin": "Check-in",
+              "surveys": "Surveys",
+              "stops": "Stops with photo",
+              "toast": "GPS check-in · 08:12",
+              "lead": "Coordinate your field workers on the ground: who arrived and where, which routes they covered, photos of every visit and surveys collected in real time."
+            }
+          }
+        },
+        "plans": {
+          "eyebrow": "Campo plans",
+          "title": "Choose the plan for your team",
+          "description": "Price per canvasser per month. Each plan includes the previous one.",
+          "items": [
+            {
+              "name": "Presence",
+              "description": "Who arrived, when and where, with GPS.",
+              "price": "$39"
+            },
+            {
+              "name": "Field",
+              "description": "Presence + surveys during the shift.",
+              "price": "$79"
+            },
+            {
+              "name": "Evidence",
+              "description": "Field + route, stops and a photo of every visit.",
+              "price": "$149"
+            },
+            {
+              "name": "Full audit",
+              "description": "Evidence + INE voter ID validation with automatic alerts.",
+              "price": "$299",
+              "recommended": true
+            }
+          ],
+          "note": "The more canvassers, the lower the price per user.",
+          "footnote": "Prices in Mexican pesos, plus VAT. Minimum contract of 20 users.",
+          "cta": "Request a quote"
+        }
+      },
+      "platforms": {
+        "eyebrow": "Our own platforms",
+        "title": "Technology you can use today",
+        "description": "We don't just recommend tools: we build and run our own. Use them on your own or with our support."
+      }
     }
   }
 }

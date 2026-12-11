@@ -4,106 +4,40 @@ import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { Menu, X } from "lucide-react";
 
+import { LINES } from "@/components/lines/lines";
 import styles from "./landing.module.css";
-
-type ActiveSection =
-  | "servicios"
-  | "tecnologia"
-  | "proceso"
-  | null;
 
 export default function NavBar() {
   const t = useTranslations("landing");
   const locale = useLocale();
   const pathname = usePathname();
-  const isHome = pathname === `/${locale}` || pathname === "/";
-  const sectionHref = (hash: string) => (isHome ? `#${hash}` : `/${locale}#${hash}`);
+  const [open, setOpen] = useState(false);
 
-  const [activeSection, setActiveSection] = useState<ActiveSection>(null);
-
+  // Links close the menu on click; Escape closes it too.
   useEffect(() => {
-    const ids = ["servicios", "tecnologia", "proceso"] as const;
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
+  const isHome = pathname === `/${locale}` || pathname === "/";
+  const linePaths = LINES.map((l) => `/${locale}/${l.path}`);
+  // Pages with their own contact form keep the CTA on the page.
+  const hasContact = isHome || linePaths.includes(pathname);
 
-    /** Pixels from viewport top; align with fixed nav (~56px) + small margin */
-    const sectionActivationY = 72;
-
-    const computeActiveFromScroll = () => {
-      const contactEl = document.getElementById("contact");
-      if (contactEl) {
-        const contactTop = contactEl.getBoundingClientRect().top;
-        if (contactTop <= sectionActivationY) {
-          setActiveSection(null);
-          return;
-        }
-      }
-
-      // Last section (in page order) whose top has crossed the activation line.
-      let nextActive: ActiveSection = null;
-      for (const id of ids) {
-        const el = document.getElementById(id);
-        if (!el) continue;
-        const top = el.getBoundingClientRect().top;
-        if (top <= sectionActivationY) {
-          nextActive = id;
-        }
-      }
-
-      setActiveSection(nextActive);
-    };
-
-    const setFromHash = () => {
-      const rawHash = window.location.hash.replace("#", "");
-      if (rawHash === "contact") {
-        setActiveSection(null);
-        return;
-      }
-      if (ids.includes(rawHash as (typeof ids)[number])) {
-        setActiveSection(rawHash as ActiveSection);
-      }
-    };
-
-    if (window.location.hash) setFromHash();
-
-    let raf = 0;
-    const onScrollOrResize = () => {
-      if (raf) return;
-      raf = window.requestAnimationFrame(() => {
-        raf = 0;
-        computeActiveFromScroll();
-      });
-    };
-
-    const onHashChange = () => {
-      setFromHash();
-      window.requestAnimationFrame(() => {
-        computeActiveFromScroll();
-      });
-    };
-
-    computeActiveFromScroll();
-    const syncAfterLayout = window.requestAnimationFrame(() => {
-      computeActiveFromScroll();
-    });
-
-    window.addEventListener("scroll", onScrollOrResize, { passive: true });
-    window.addEventListener("resize", onScrollOrResize);
-    window.addEventListener("hashchange", onHashChange);
-
-    return () => {
-      window.removeEventListener("scroll", onScrollOrResize);
-      window.removeEventListener("resize", onScrollOrResize);
-      window.removeEventListener("hashchange", onHashChange);
-      if (raf) window.cancelAnimationFrame(raf);
-      window.cancelAnimationFrame(syncAfterLayout);
-    };
-  }, []);
+  const links = [
+    ...LINES.map((l) => ({ href: `/${locale}/${l.path}`, label: t(`nav.links.${l.key}`) })),
+    { href: `/${locale}/observatorio`, label: t("nav.links.observatory") },
+    { href: `/${locale}/analisis`, label: t("nav.links.analysis") },
+  ];
 
   return (
     <header className={styles.nav}>
       <div className={styles.navInner}>
-        <a
-          href={sectionHref("top")}
+        <Link
+          href={`/${locale}`}
           className={styles.brand}
           aria-label={t("nav.brand").replace(/\n/g, " ")}
         >
@@ -112,58 +46,44 @@ export default function NavBar() {
             <span className={styles.brandDot}>·</span>
           </span>
           <span className={styles.brandText}>{t("nav.brand")}</span>
-        </a>
+        </Link>
 
-        <nav className={styles.navLinks} aria-label="Primary">
-          <a
-            href={sectionHref("servicios")}
-            className={`${styles.navLink} ${
-              activeSection === "servicios" ? styles.navLinkActive : ""
-            }`}
-          >
-            <span className={styles.navLinkText}>{t("nav.links.services")}</span>
-          </a>
-          <a
-            href={sectionHref("tecnologia")}
-            className={`${styles.navLink} ${
-              activeSection === "tecnologia" ? styles.navLinkActive : ""
-            }`}
-          >
-            <span className={styles.navLinkText}>
-              {t("nav.links.technology")}
-            </span>
-          </a>
-          <a
-            href={sectionHref("proceso")}
-            className={`${styles.navLink} ${
-              activeSection === "proceso" ? styles.navLinkActive : ""
-            }`}
-          >
-            <span className={styles.navLinkText}>{t("nav.links.process")}</span>
-          </a>
-          <Link
-            href={`/${locale}/observatorio`}
-            className={`${styles.navLink} ${
-              pathname.startsWith(`/${locale}/observatorio`) ? styles.navLinkActive : ""
-            }`}
-          >
-            <span className={styles.navLinkText}>{t("nav.links.observatory")}</span>
-          </Link>
-          {/* Descomentar para mostrar Auditorías & Análisis en el menú:
-          <Link
-            href={`/${locale}/analisis`}
-            className={`${styles.navLink} ${
-              pathname.startsWith(`/${locale}/analisis`) ? styles.navLinkActive : ""
-            }`}
-          >
-            <span className={styles.navLinkText}>{t("nav.links.analysis")}</span>
-          </Link>
-          */}
+        <nav id="site-menu" className={styles.navLinks} data-open={open} aria-label="Primary">
+          {links.map(({ href, label }) => {
+            const active = pathname === href || pathname.startsWith(`${href}/`);
+            return (
+              <Link
+                key={href}
+                href={href}
+                className={`${styles.navLink} ${active ? styles.navLinkActive : ""}`}
+                aria-current={active ? "page" : undefined}
+                onClick={() => setOpen(false)}
+              >
+                <span className={styles.navLinkText}>{label}</span>
+              </Link>
+            );
+          })}
         </nav>
 
-        <a href={sectionHref("contact")} className={styles.navCta}>
-          {t("nav.cta")}
-        </a>
+        <div className={styles.navActions}>
+          <a
+            href={hasContact ? "#contact" : `/${locale}#contact`}
+            className={styles.navCta}
+            onClick={() => setOpen(false)}
+          >
+            {t("nav.cta")}
+          </a>
+          <button
+            type="button"
+            className={styles.navToggle}
+            aria-expanded={open}
+            aria-controls="site-menu"
+            aria-label={t(open ? "nav.closeMenu" : "nav.openMenu")}
+            onClick={() => setOpen((o) => !o)}
+          >
+            {open ? <X size={20} /> : <Menu size={20} />}
+          </button>
+        </div>
       </div>
     </header>
   );

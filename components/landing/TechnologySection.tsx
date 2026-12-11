@@ -3,7 +3,10 @@ import { getTranslations } from "next-intl/server";
 
 import styles from "./landing.module.css";
 
-export default async function TechnologySection() {
+export default async function TechnologySection({
+  eyebrow,
+  title,
+}: { eyebrow?: string; title?: string } = {}) {
   const t = await getTranslations("landing");
 
   const cards = [
@@ -17,8 +20,8 @@ export default async function TechnologySection() {
       <div className={styles.sectionInner}>
         <div className={styles.techHeaderGrid}>
           <div>
-            <div className={styles.eyebrow}>{t("technology.eyebrow")}</div>
-            <div className={styles.h2}>{t("technology.title")}</div>
+            <div className={styles.eyebrow}>{eyebrow ?? t("technology.eyebrow")}</div>
+            <h2 className={styles.h2}>{title ?? t("technology.title")}</h2>
             <div className={styles.p}>{t("technology.description")}</div>
           </div>
 
