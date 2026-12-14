@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informe preliminar de auditoría — Registro Agrario Nacional (RAN) 2025</title>
+<style>
+:root {
+  --ink:#efe9dc; --muted:#b9b2a3; --line:#3a3428; --bg:#0b0b0a; --paper:#12110e;
+  --ha:#c9a84c; --hb:#a8893a; --hc:#e2c47a; --id:#8f8672; --accent:#c9a84c;
+}
+* { box-sizing:border-box; }
+body { margin:0; font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.55; font-size:15px; overflow-wrap:break-word; }
+.cover { background:radial-gradient(900px 420px at 85% 0%,rgba(201,168,76,.30),transparent 60%),linear-gradient(135deg,#070706,#12100a 60%,#1c1a13); color:#f5f2ec; padding:48px 40px 34px; }
+.cover .kicker { text-transform:uppercase; letter-spacing:.16em; font-size:12px; opacity:.75; }
+.cover h1 { font-size:34px; line-height:1.2; margin:10px 0 8px; font-weight:700; }
+.cover .sub { font-size:17px; opacity:.9; max-width:900px; }
+.cover .meta { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; margin-top:26px; }
+.cover .meta div { background:rgba(201,168,76,.10); border:1px solid rgba(201,168,76,.30); border-radius:10px; padding:10px 14px; }
+.cover .meta b { display:block; font-size:11px; letter-spacing:.1em; text-transform:uppercase; opacity:.7; }
+.wrap { max-width:1060px; margin:0 auto; padding:0 26px 60px; }
+.toc { background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:14px 18px; margin:24px 0; display:flex; flex-wrap:wrap; gap:6px 16px; font-size:13px; }
+.toc a { color:var(--accent); text-decoration:none; }
+.toc a:hover { text-decoration:underline; }
+section { background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:26px 30px; margin:22px 0; }
+h2 { font-size:23px; margin:0 0 6px; color:var(--accent); border-bottom:2px solid #3a3428; padding-bottom:10px; }
+h3 { font-size:16px; margin:24px 0 10px; }
+p.lead { color:var(--muted); margin:10px 0 0; }
+p.note { background:#1c1a13; border-left:4px solid #c9a84c; padding:10px 14px; border-radius:0 8px 8px 0; font-size:14px; color:#d9d2c4; }
+p.muted { color:var(--muted); }
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(168px,1fr)); gap:12px; margin:18px 0 8px; }
+.card { border:1px solid var(--line); border-radius:10px; padding:12px 14px; background:#17150f; }
+.cv { font-size:22px; font-weight:700; color:var(--accent); font-variant-numeric:tabular-nums; }
+.cl { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-top:2px; }
+.cn { font-size:12px; color:var(--muted); margin-top:4px; }
+.tw { overflow-x:auto; margin:10px 0 4px; }
+table { border-collapse:collapse; width:100%; font-size:13px; }
+th, td { border-bottom:1px solid var(--line); padding:7px 9px; text-align:left; vertical-align:top; }
+th { background:#1c1a13; font-size:11.5px; text-transform:uppercase; letter-spacing:.04em; color:#d8c79d; }
+td.num, th.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+tr:hover td { background:#1c1a13; }
+code { font-family:Consolas,monospace; font-size:12px; background:#1c1a13; color:#e2c47a; padding:1px 5px; border-radius:4px; white-space:nowrap; }
+.bars { margin:8px 0 14px; }
+.bar { display:grid; grid-template-columns:minmax(180px,1.2fr) 2fr auto; grid-template-areas:"l t v"; gap:10px; align-items:center; margin:5px 0; font-size:12.5px; }
+.bl { grid-area:l; color:#cfc7b8; min-width:0; }
+.bt { grid-area:t; background:#2a2720; height:12px; border-radius:6px; overflow:hidden; }
+.bf { display:block; height:100%; background:linear-gradient(90deg,#e2c47a,#c9a84c); }
+.bv { grid-area:v; font-variant-numeric:tabular-nums; text-align:right; white-space:nowrap; color:#d8c79d; }
+.finding { border:1px solid var(--line); border-left:6px solid var(--hb); border-radius:8px; padding:14px 18px; margin:14px 0; background:#12110e; }
+.finding.ha { border-left-color:var(--ha); }
+.finding.hc { border-left-color:var(--hc); }
+.finding.id { border-left-color:var(--id); }
+.finding h3 { margin:6px 0 6px; font-size:15.5px; }
+.finding p { margin:0; font-size:13.5px; color:#d9d2c4; }
+.finding p.src { margin-top:8px; font-size:12px; color:var(--muted); }
+.idline { display:flex; align-items:center; gap:10px; }
+.badge { font-size:10.5px; font-weight:700; letter-spacing:.08em; color:#0a0a0a; background:var(--hb); padding:2px 8px; border-radius:99px; }
+.badge.ha { background:var(--ha); } .badge.hc { background:var(--hc); } .badge.id { background:var(--id); }
+ul { margin:8px 0; padding-left:22px; }
+li { margin:5px 0; }
+.footer { text-align:center; color:var(--muted); font-size:12px; padding:18px 0 0; }
+@media screen and (max-width:640px) {
+  .cover { padding:26px 16px 20px; }
+  .cover h1 { font-size:25px; }
+  .cover .sub { font-size:14.5px; }
+  .cover .meta { grid-template-columns:1fr 1fr; gap:8px; margin-top:18px; }
+  .cover .meta div { padding:8px 10px; font-size:13px; }
+  .wrap { padding:0 10px 32px; }
+  .toc { padding:10px 12px; gap:5px 12px; font-size:12px; margin:12px 0 4px; }
+  section { padding:16px 14px; margin:12px 0; border-radius:10px; }
+  h2 { font-size:19px; padding-bottom:7px; }
+  h3 { font-size:14.5px; margin:18px 0 7px; }
+  p.lead { font-size:14px; }
+  .cards { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+  .cv { font-size:16px; }
+  .finding { padding:12px 13px; }
+  .bar { grid-template-columns:minmax(0,1fr) auto; grid-template-areas:"l v" "t t"; row-gap:5px; }
+  table { font-size:11px; }
+  th, td { padding:6px 6px; }
+  code { font-size:10.5px; }
+  .tw:has(th:nth-child(5))::before { content:"\2194  Si la tabla no cabe, desliza para ver m\00e1s"; position:sticky; left:0; display:block; width:max-content; max-width:100%; padding:2px 8px 6px; font-size:10.5px; color:#b9b2a3; }
+}
+@media screen and (max-width:340px) {
+  .cover .meta { grid-template-columns:1fr; }
+  .cover h1 { font-size:22px; }
+  .cards { grid-template-columns:1fr; }
+  .cv { font-size:18px; }
+}
+@media print {
+  body { background:#0b0b0a; font-size:11.5px; }
+  * { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  .cover { padding:34px 26px; }
+  section { border:none; padding:8px 0; margin:8px 0; page-break-inside:auto; }
+  .toc { display:none; }
+  .finding, .card, tr { page-break-inside:avoid; }
+  h2 { page-break-after:avoid; }
+  a { color:inherit; text-decoration:none; }
+}
+</style>
+<style>
+/* compatibilidad de contenido AGIL con paleta INCAR */
+.disclaimer { background:#1c1a13; border:1px solid var(--line); border-left:4px solid var(--hb); color:#d9d2c4; padding:12px 16px; border-radius:0 8px 8px 0; margin:14px 0; font-size:14px; }
+.kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(168px,1fr)); gap:12px; margin:18px 0 8px; }
+.kpi { border:1px solid var(--line); border-radius:10px; padding:12px 14px; background:#17150f; }
+.kpi .v { font-size:22px; font-weight:700; color:var(--accent); font-variant-numeric:tabular-nums; display:block; }
+.kpi .l { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-top:2px; display:block; }
+section.kpis { background:none; border:none; padding:0; margin:0; }
+.findings-counts { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0; }
+.chip { font-size:10.5px; font-weight:700; letter-spacing:.08em; color:#0a0a0a; background:var(--hb); padding:2px 8px; border-radius:99px; }
+.chip.ha { background:var(--ha); } .chip.hc { background:var(--hc); } .chip.id { background:var(--id); }
+.finding.featured { border:1px solid rgba(201,168,76,.4); background:#151309; }
+.proc { background:var(--paper); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:8px; padding:14px 18px; margin:14px 0; }
+.proc h3 { margin:0 0 6px; font-size:15.5px; }
+.tag { display:inline-block; font-size:10.5px; font-weight:700; letter-spacing:.06em; color:var(--hc); background:#1c1a13; border:1px solid var(--line); padding:2px 8px; border-radius:6px; margin:0 6px 6px 0; }
+.chart-grid { display:grid; gap:12px; margin:14px 0; }
+.chart-card { background:var(--paper); border:1px solid var(--line); border-radius:10px; padding:14px 16px 8px; margin:10px 0; }
+.chart-card h3 { margin:0 0 4px; font-size:15px; color:var(--hc); }
+.chart-card .caption { font-size:12px; color:var(--muted); margin:0 0 8px; }
+.chart-wrap { position:relative; height:280px; }
+.scroll { overflow-x:auto; }
+.glossary dt { font-weight:700; margin-top:10px; color:var(--hc); }
+.glossary dd { margin-left:0; color:var(--muted); }
+div.note, .if-note, .rp-note { background:#1c1a13; border-left:4px solid #c9a84c; padding:10px 14px; border-radius:0 8px 8px 0; font-size:14px; color:#d9d2c4; margin:12px 0; }
+.if-wrap { max-width:1060px; margin:0 auto; padding:0 26px 60px; }
+.if-box { border:1px solid var(--line); border-left:6px solid var(--hb); border-radius:8px; padding:14px 18px; margin:14px 0; background:var(--paper); }
+.if-box h3 { margin:6px 0; font-size:15.5px; }
+.if-box.warn { border-left-color:#c98850; }
+.if-kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(168px,1fr)); gap:12px; margin:18px 0 8px; }
+.if-kpi { border:1px solid var(--line); border-radius:10px; padding:12px 14px; background:#17150f; }
+.if-kpi b { display:block; font-size:22px; color:var(--accent); line-height:1.2; }
+.if-kpi span { display:block; font-size:11.5px; color:var(--muted); margin-top:4px; }
+.if-chart, .plot { background:#f8f5ec; border:1px solid var(--line); border-radius:10px; padding:12px; margin:12px 0; }
+.if-table { overflow-x:auto; margin:10px 0 4px; }
+.if-foot, .doc-footer { color:var(--muted); font-size:12px; margin-top:16px; }
+ul.bullets { margin:8px 0; padding-left:22px; }
+ul.bullets li { margin:5px 0; }
+.meta-strip { color:var(--muted); font-size:13px; }
+</style>
+
+<style id="agil-movil">
+@media (max-width:650px){
+ html,body{max-width:100%!important;overflow-x:hidden!important}
+ *{min-width:0!important;box-sizing:border-box}
+ img,svg,canvas,video{max-width:100%!important;height:auto!important}
+ h1{font-size:clamp(26px,7.5vw,38px)!important;line-height:1.08!important}
+ h1,h2,h3,h4,p,li,td,th,div,span{overflow-wrap:break-word!important}
+ h1,h2,h3,.cover-title-main,.cover-title-sub{white-space:normal!important}
+ .agil-scroll{display:block;width:100%;max-width:100%;overflow-x:auto;overflow-y:hidden;
+  -webkit-overflow-scrolling:touch}
+ .agil-scroll table{width:max-content!important;min-width:100%!important;max-width:none!important}
+ [class*="grid"]{display:grid!important;grid-template-columns:1fr!important;gap:12px!important}
+ [class*="kpi-grid"],[class*="kpis"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ [class*="logos"]{display:flex!important;flex-wrap:wrap!important;gap:8px!important;
+  justify-content:center!important}
+ [class*="logos"] img{max-height:42px!important;width:auto!important;max-width:45%!important}
+ [class*="kpi"]{min-width:0!important;height:auto!important;overflow:visible!important}
+ [class*="header"],[class*="top-bar"],[class*="contact"],[class*="justify-between"]{
+  display:block!important;width:100%!important;max-width:100%!important}
+}
+@media print{
+ .agil-scroll{overflow:visible!important;width:100%!important}
+ .agil-scroll table{width:100%!important;min-width:0!important}
+}
+
+@media (max-width:650px){
+ .agil-scroll table.agil-cards{display:block!important;width:100%!important;min-width:0!important;
+  max-width:100%!important;border:0!important;background:none!important;font-size:12px!important}
+ table.agil-cards>thead{display:none!important}
+ table.agil-cards>tbody,table.agil-cards>tfoot{display:block!important}
+ table.agil-cards>tbody>tr,table.agil-cards>tfoot>tr{display:block!important;margin:0 0 12px!important;
+  border:1px solid #d9d2c3;border-radius:8px;overflow:hidden;background:#fff}
+ table.agil-cards>tbody>tr>td,table.agil-cards>tbody>tr>th,
+ table.agil-cards>tfoot>tr>td,table.agil-cards>tfoot>tr>th{display:grid!important;
+  grid-template-columns:40% 60%!important;gap:8px;width:auto!important;max-width:none!important;
+  padding:7px 10px!important;border:0!important;border-bottom:1px solid #eee!important;
+  text-align:left!important;vertical-align:top!important;white-space:normal!important;
+  overflow:visible!important;line-height:1.4!important}
+ table.agil-cards>tbody>tr>td:last-child,table.agil-cards>tbody>tr>th:last-child,
+ table.agil-cards>tfoot>tr>td:last-child,table.agil-cards>tfoot>tr>th:last-child{
+  border-bottom:0!important}
+ table.agil-cards>tbody>tr>td::before,table.agil-cards>tfoot>tr>td::before{
+  content:attr(data-label);font-weight:700;font-size:9.5px;line-height:1.3;
+  text-transform:uppercase;color:#8a6d3b;letter-spacing:.03em}
+ table.agil-cards>tbody>tr>td:not([data-label])::before,
+ table.agil-cards>tfoot>tr>td:not([data-label])::before{display:none}
+ table.agil-cards>tbody>tr>th,table.agil-cards>tfoot>tr>th{display:block!important;
+  background:#f6f1e7;font-weight:700;grid-template-columns:none!important}
+ table.agil-cards>tbody>tr>th::before,table.agil-cards>tfoot>tr>th::before{display:none!important}
+}
+@media print{
+ table.agil-cards{display:table!important;width:100%!important;min-width:0!important}
+ table.agil-cards>thead{display:table-header-group!important}
+ table.agil-cards>tbody{display:table-row-group!important}
+ table.agil-cards>tfoot{display:table-footer-group!important}
+ table.agil-cards>tbody>tr,table.agil-cards>tfoot>tr{display:table-row!important;margin:0!important;
+  border:0!important;border-radius:0!important;overflow:visible!important;background:none!important}
+ table.agil-cards>tbody>tr>td,table.agil-cards>tbody>tr>th,
+ table.agil-cards>tfoot>tr>td,table.agil-cards>tfoot>tr>th{display:table-cell!important;
+  width:auto!important;padding:6px 7px!important;border-bottom:1px solid #ddd!important;
+  white-space:normal!important;grid-template-columns:none!important}
+ table.agil-cards>tbody>tr>th{background:none!important}
+ table.agil-cards td::before{content:none!important}
+}
+table.agil-cards>tbody>tr>td:not([data-label]),table.agil-cards>tfoot>tr>td:not([data-label]){display:block!important}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script>
+if (window.Chart) {
+  Chart.defaults.color = '#d8c79d';
+  Chart.defaults.borderColor = 'rgba(201,168,76,.28)';
+  Chart.defaults.font.family = "'Segoe UI', system-ui, sans-serif";
+}
+</script>
+
+</head>
+<body>
+<!-- agil-logo-banner -->
+<div class="agil-logo-banner" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:10px 20px;background:#000000;border-bottom:3px solid #c5a059;box-sizing:border-box;width:100%;">
+  <img src="data:image/png;base64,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" alt="AGIL SOLUTIONS • FARO POLÍTICO" style="max-width:100%;height:auto;max-height:46px;display:block;margin:0;" />
+  <span style="font-size:11px;color:#c5a059;font-weight:700;letter-spacing:0.06em;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;">PLATAFORMA NACIONAL DE TRANSPARENCIA</span>
+</div>
+<!-- /agil-logo-banner -->
+
+<header class="cover">
+  <div class="kicker">Auditoría ciudadana · PA-01 a PA-08 + OSINT RFC</div>
+  <h1>Informe preliminar de auditoría — Registro Agrario Nacional (RAN) 2025</h1>
+  <div class="sub">CMX - Alcaldia Registro Agrario Nacional (RAN) · Ejercicio 2025</div>
+  <div class="meta">
+    <div><b>Corte</b>2026-09-05</div>
+    <div><b>Ejercicio</b>2025</div>
+    <div><b>Sujeto</b>CMX - Alcaldia Registro Agrario Nacional (RAN)</div>
+    <div><b>Fuente</b>PLATAFORMA NACIONAL DE TRANSPARENCIA</div>
+  </div>
+</header>
+<div class="wrap">
+  <nav class="toc"><a href="#resumen">1. Resumen ejecutivo</a><a href="#hallazgos">2. Hallazgos principales</a><a href="#fuentes">3. Fuentes y alcance</a><a href="#programa">4. Programa de procedimientos de auditoría</a><a href="#pa01">5. Detalle PA-01 — Contratos y padrón</a><a href="#pa02">6. Detalle PA-02 — Honorarios</a><a href="#pa03">7. Detalle PA-03 — Permisos y concesiones</a><a href="#pa04">8. Detalle PA-04 — Sueldos / remuneraciones</a><a href="#pa05">9. Detalle PA-05 — Programas sociales</a><a href="#pa06">10. Detalle PA-06 — Publicidad oficial</a><a href="#pa07">11. Detalle PA-07 — Cruces transversales</a><a href="#pa08">12. Detalle PA-08 — Calidad de datos</a><a href="#osint">13. Detalle OSINT por RFC — Listas SAT y web</a><a href="#limitaciones">14. Limitaciones y evidencia aún faltante</a><a href="#glosario">15. Glosario breve</a></nav>
+  <div class="disclaimer">
+      <strong>Aviso importante.</strong> Este documento presenta <em>hallazgos preliminares</em>
+      con base exclusiva en información pública descargada de la PNT. No constituye una
+      determinación de responsabilidad administrativa o penal. Los indicadores señalan riesgos
+      que requieren explicación o revisión documental adicional.
+    </div>
+  
+<section id="resumen">
+    <h2>1. Resumen ejecutivo</h2>
+    <p class="lead">
+      Análisis preliminar de la <strong>Registro Agrario Nacional (RAN)</strong> (ejercicio 2025).
+      Contratos: <strong>197 únicos</strong> por
+      <strong>$604,030,643</strong>.
+      Honorarios: <strong>58 personas</strong>.
+      Nómina: <strong>0 nombres</strong>
+      (0 coincidencias exactas honorarios∩nómina).
+      OSINT: <strong>102 RFC</strong> consultados
+      (69-B: 0; Lista 69: 2).
+    </p>
+    <div class="kpis">
+      <div class="kpi"><span class="v">27</span><span class="l">Hallazgos emitidos</span></div>
+      <div class="kpi"><span class="v">1</span><span class="l">Alto riesgo (H-A)</span></div>
+      <div class="kpi"><span class="v">$604,030,643</span><span class="l">Contratos deduplicados</span></div>
+      <div class="kpi"><span class="v">102</span><span class="l">RFC consultados (OSINT)</span></div>
+    </div>
+    <p>
+      El núcleo del informe son los <a href="#hallazgos"><strong>hallazgos</strong></a>
+      (ordenados por severidad). Las secciones PA-/OSINT más abajo son el detalle analítico de soporte.
+    </p>
+    <ul class="bullets">
+      <li><strong>PA-01:</strong> 44.7% adjudicación directa; 104 ganadores fuera del padrón ($604,030,643).</li>
+      <li><strong>PA-07:</strong> 0 nombres en honorarios y nómina; 0 contratos de publicidad en PA-01; sanciones 51118: 0/0/0 cruces hon/nómina/prov.</li>
+      <li><strong>OSINT:</strong> 0 en 69-B · 2 en Lista 69 · 18 RFC ≥2020 · score alto: Mecánica Pive / Jabetza / Casca.</li>
+    </ul>
+  </section>
+
+  
+<section id="hallazgos">
+    <h2>2. Hallazgos principales</h2>
+    <div class="findings-panel">
+      <p class="panel-lead">
+        <strong>27 hallazgos</strong> consolidados de PA-01…08 y OSINT-RFC,
+        ordenados por severidad. Esta es la sección central del informe preliminar.
+      </p>
+      <div class="findings-counts" aria-label="Conteo por clase">
+        <span class="chip ha">H-A alto riesgo · 1</span>
+        <span class="chip hb">H-B observación · 15</span>
+        <span class="chip hc">H-C mejora · 6</span>
+        <span class="chip id">I-D evidencia pendiente · 5</span>
+      </div>
+      <div class="findings-stack">
+        
+    <article class="finding ha featured">
+      <div class="idline">
+        <span class="badge ha">H-A</span>
+        <code>IZT-2025-PA01-004</code>
+      </div>
+      <h3>Muestra de contratos materiales que requieren profundización</h3>
+      <p class="hechos">40 contratos ≥ $5 M. Destacan objetos sensibles (fachadas/viviendas, útiles escolares, limpieza AD, alimentos CCCI). Sin PDFs no se descarta sobreprecio o beneficio selectivo.</p>
+    </article>
+
+    <article class="finding hb">
+      <div class="idline">
+        <span class="badge hb">H-B</span>
+        <code>IZT-2025-OSINT-001</code>
+      </div>
+      <h3>Barrido SAT 69/69-B sobre 102 RFC de proveedores</h3>
+      <p class="hechos">Consultados 102 RFC únicos de contratos Iztapalapa 2025. Hits 69-B (EFOS): 0. Hits Lista 69: 2. Errores de consulta: 2. Fuente: índice público (efoscheck); verificar en portal SAT antes de elevar hallazgos.</p>
+    </article>
+
+    <article class="finding hb">
+      <div class="idline">
+        <span class="badge hb">H-B</span>
+        <code>IZT-2025-OSINT-004</code>
+      </div>
+      <h3>Empresas con RFC ≥2020 y monto ≥ $1 M</h3>
+      <p class="hechos">14 empresas; monto agregado $200,691,638. Priorizar expediente y competencia efectiva.</p>
+    </article>
+
+    <article class="finding hb">
+      <div class="idline">
+        <span class="badge hb">H-B</span>
+        <code>IZT-2025-OSINT-CRO161</code>
+      </div>
+      <h3>Crolsa: limpieza integral por adjudicación directa material</h3>
+      <p class="hechos">Crolsa concentra adjudicación directa de limpieza integral de oficinas (~$17.3 M) entre otros contratos. Revisar fundamento de excepción y comparables de mercado.</p>
+    </article>
+
+    <article class="finding hb">
+      <div class="idline">
+        <span class="badge hb">H-B</span>
+        <code>IZT-2025-PA01-001</code>
+      </div>
+      <h3>Las filas publicadas inflan el monto si no se deduplican</h3>
+      <p class="hechos">El archivo tiene 197 filas y monto bruto $604,030,643. Tras unificar por número de contrato quedan 197 contratos y $604,030,643. 0 contratos con filas repetidas (máx. 1; inflación ≈ 1.00×).</p>
+    </article>
+
+    <article class="finding hb">
+      <div class="idline">
+        <span class="badge hb">H-B</span>
+        <code>IZT-2025-PA01-002</code>
+      </div>
+      <h3>La adjudicación directa es el procedimiento más frecuente</h3>
+      <p class="hechos">88 de 197 contratos (44.7%) por AD, $144,255,235 (23.9% del monto).</p>
+    </article>
+
+    <article class="finding hb">
+      <div class="idline">
+        <span class="badge hb">H-B</span>
+        <code>IZT-2025-PA01-003</code>
+      </div>
+      <h3>Concentración y recurrencia de proveedores</h3>
+      <p class="hechos">Top 5 ≈ 24.5% del monto; top 10 ≈ 41.5%. 15 proveedores con ≥3 contratos.</p>
+    </article>
+
+    <article class="finding hb">
+      <div class="idline">
+        <span class="badge hb">H-B</span>
+        <code>IZT-2025-PA01-005</code>
+      </div>
+      <h3>Empresas con RFC reciente y montos relevantes</h3>
+      <p class="hechos">18 RFC ≥2020 concentran $203,296,295 (33.7% del monto deduplicado).</p>
+    </article>
+
+    <article class="finding hb">
+      <div class="idline">
+        <span class="badge hb">H-B</span>
+        <code>IZT-2025-PA02-001</code>
+      </div>
+      <h3>Republicación trimestral infla el conteo de honorarios</h3>
+      <p class="hechos">El archivo tiene 4680 filas, pero solo 1008 números de contrato únicos y 975 personas distintas. 894 contratos aparecen en más de un periodo (3672 filas extras).</p>
+    </article>
+
+    <article class="finding hb">
+      <div class="idline">
+        <span class="badge hb">H-B</span>
+        <code>IZT-2025-PA02-002</code>
+      </div>
+      <h3>Personas con múltiples contratos de honorarios</h3>
+      <p class="hechos">25 personas acumulan 2 o más contratos únicos. El monto bruto deduplicado estimado es 5,221,804 MXN.</p>
+    </article>
+
+    <article class="finding hb">
+      <div class="idline">
+        <span class="badge hb">H-B</span>
+        <code>IZT-2025-PA03-001</code>
+      </div>
+      <h3>Alto volumen de actos con tipología genérica «Otro»</h3>
+      <p class="hechos">De 703 filas, 0 (0.0%) se clasifican como «Otro (especificar)», lo que reduce la fiscalización por tipo.</p>
+    </article>
+
+    <article class="finding hb">
+      <div class="idline">
+        <span class="badge hb">H-B</span>
+        <code>IZT-2025-PA03-002</code>
+      </div>
+      <h3>Titulares recurrentes de permisos/actos</h3>
+      <p class="hechos">Se identifican 6 titulares con ≥5 actos publicados. La recurrencia eleva el riesgo de trato preferencial y requiere cruce con proveedores.</p>
+    </article>
+
+    <article class="finding hb">
+      <div class="idline">
+        <span class="badge hb">H-B</span>
+        <code>IZT-2025-PA06-001</code>
+      </div>
+      <h3>Publicidad oficial concentrada en pocos proveedores y contratos</h3>
+      <p class="hechos">9 filas de difusión; 1 proveedores; 0 contratos distintos. Suma de presupuestos asignados máximos por contrato ≈ 0 MXN. Top 5 por filas concentran ≈ 0.0% de ese presupuesto asignado.</p>
+    </article>
+
+    <article class="finding hb">
+      <div class="idline">
+        <span class="badge hb">H-B</span>
+        <code>IZT-2025-PA06-002</code>
+      </div>
+      <h3>Un contrato concentra muchas filas de medios/campañas</h3>
+      <p class="hechos">Sin contratos parseados.</p>
+    </article>
+
+    <article class="finding hb">
+      <div class="idline">
+        <span class="badge hb">H-B</span>
+        <code>IZT-2025-PA07-004</code>
+      </div>
+      <h3>Titulares recurrentes de permisos que también son proveedores</h3>
+      <p class="hechos">1 razones sociales/nombres recurrentes en permisos coinciden con ganadores de contratos.</p>
+    </article>
+
+    <article class="finding hb">
+      <div class="idline">
+        <span class="badge hb">H-B</span>
+        <code>IZT-2025-PA08-002</code>
+      </div>
+      <h3>Inflación sistemática por republicación en varios formatos</h3>
+      <p class="hechos">Contratos factor ≈1.00×; honorarios ≈4.64× filas/contrato; sueldos ≈0.00× filas/persona.</p>
+    </article>
+
+    <article class="finding hc">
+      <div class="idline">
+        <span class="badge hc">H-C</span>
+        <code>ASCM-2025-PA08-001</code>
+      </div>
+      <h3>La calidad de carga limita la fiscalización automática</h3>
+      <p class="hechos">Duplicados por republicación trimestral, RFC con posibles variantes y campos mal tipificados (vistos en PA-01) reducen la confiabilidad de conteos públicos sin limpieza previa.</p>
+    </article>
+
+    <article class="finding hc">
+      <div class="idline">
+        <span class="badge hc">H-C</span>
+        <code>IZT-2025-OSINT-003</code>
+      </div>
+      <h3>Proveedores en Lista 69 (otros supuestos SAT)</h3>
+      <p class="hechos">2 RFC. Detalle top: HEJR830917LB9 ['Reducción de multas (Art. 74)'] $599,862; CCO110708932 ['Cancelados', 'Reducción de multas (Art. 74)'] $450,000</p>
+    </article>
+
+    <article class="finding hc">
+      <div class="idline">
+        <span class="badge hc">H-C</span>
+        <code>IZT-2025-PA03-003</code>
+      </div>
+      <h3>Campos críticos incompletos (monto, hipervínculo, titular)</h3>
+      <p class="hechos">9.0% sin monto/beneficio numérico; 0.1% sin hipervínculo; 0.0% sin titular identificable.</p>
+    </article>
+
+    <article class="finding hc">
+      <div class="idline">
+        <span class="badge hc">H-C</span>
+        <code>IZT-2025-PA07-001</code>
+      </div>
+      <h3>Sin coincidencias exactas honorarios ↔ nómina</h3>
+      <p class="hechos">No hubo igualdad exacta de nombre normalizado entre ambos universos. Pueden existir homonimias parciales o diferencias tipográficas no capturadas.</p>
+    </article>
+
+    <article class="finding hc">
+      <div class="idline">
+        <span class="badge hc">H-C</span>
+        <code>IZT-2025-PA07-005</code>
+      </div>
+      <h3>Sin cruce onomástico de sanciones 51118 con honorarios/nómina/proveedores</h3>
+      <p class="hechos">Se revisaron 5 personas del formato 51118; no hubo igualdad exacta de nombre normalizado con los universos cruzados.</p>
+    </article>
+
+    <article class="finding hc">
+      <div class="idline">
+        <span class="badge hc">H-C</span>
+        <code>IZT-2025-PA08-004</code>
+      </div>
+      <h3>Permisos con tipología y campos críticos débiles</h3>
+      <p class="hechos">PA-03: 0.1% sin hipervínculo; alta proporción de actos tipificados como «Otro».</p>
+    </article>
+
+    <article class="finding id">
+      <div class="idline">
+        <span class="badge id">I-D</span>
+        <code>ASCM-2025-PA05-001</code>
+      </div>
+      <h3>Programas sociales sin desglose de padrón individualizado</h3>
+      <p class="hechos">Se registran 11 programas pero el formato 51658 no desglosa beneficiarios persona a persona.</p>
+    </article>
+
+    <article class="finding id">
+      <div class="idline">
+        <span class="badge id">I-D</span>
+        <code>IZT-2025-PA01-006</code>
+      </div>
+      <h3>Ganadores que no aparecen en el padrón por RFC</h3>
+      <p class="hechos">De 104 RFC ganadores, 0 cruzan con padrón y 104 no ($604,030,643). También 0 RFC empadronados sin contrato en este archivo.</p>
+    </article>
+
+    <article class="finding id">
+      <div class="idline">
+        <span class="badge id">I-D</span>
+        <code>IZT-2025-PA02-003</code>
+      </div>
+      <h3>Cruce con nómina pendiente de confirmación documental</h3>
+      <p class="hechos">Las coincidencias onomásticas con remuneraciones se reportan en PA-07; sin RFC de honorarios ni expediente, el cruce es indiciario.</p>
+    </article>
+
+    <article class="finding id">
+      <div class="idline">
+        <span class="badge id">I-D</span>
+        <code>IZT-2025-PA06-003</code>
+      </div>
+      <h3>Montos de publicidad requieren conciliación documental</h3>
+      <p class="hechos">Los campos anidados mezclan presupuesto asignado, ejercido al periodo y ejercido por concepto (este último se repite por fila/campaña). Se reporta presupuesto asignado por contrato y se cruza con montos PA-01.</p>
+    </article>
+
+    <article class="finding id">
+      <div class="idline">
+        <span class="badge id">I-D</span>
+        <code>IZT-2025-PA08-003</code>
+      </div>
+      <h3>Posible incompleción del formato de programas sociales</h3>
+      <p class="hechos">Descarga con 32 filas frente a ≈None de la búsqueda pública.</p>
+    </article>
+
+      </div>
+    </div>
+  </section>
+
+  
+<section id="fuentes">
+    <h2>3. Fuentes y alcance</h2>
+    <ul class="bullets">
+      <li>Consulta Pública PNT:
+        <a href="https://consultapublicamx.plataformadetransparencia.org.mx/?v=a&amp;e=9&amp;y=2025&amp;s=251" target="_blank" rel="noopener">Registro Agrario Nacional (RAN) 2025</a>
+        (e=9, y=2025, s=251).</li>
+      <li>Archivos en <code>datos/raw/PA-XX_*/</code>; resúmenes en <code>analisis/resumenes/</code>; este HTML/PDF en la raíz de <code>Registro Agrario Nacional (RAN)_2025/</code>.</li>
+      <li>Marco de trabajo: <code>procedimientos_auditoria_ran_2025.md</code>. OSINT: índice 69/69-B vía efoscheck (verificar en SAT).</li>
+      <li>Clasificación: <strong>H-A</strong> alto riesgo, <strong>H-B</strong> observación relevante, <strong>H-C</strong> mejora, <strong>I-D</strong> inconcluso por falta de evidencia.</li>
+    </ul>
+    <p class="note">
+      Una fila del JSON no siempre es una unidad económica distinta: la PNT republica por trimestre.
+      El informe privilegia unidades deduplicadas y lo declara en cada procedimiento.
+    </p>
+  </section>
+
+  
+<section id="programa">
+    <h2>4. Programa de procedimientos de auditoría</h2>
+    <p>
+      El auditor actúa para identificar <strong>desvíos aparentes</strong>, <strong>observaciones de control</strong>
+      y <strong>actividades sospechosas</strong> (conflicto de interés, clientelismo, simulación, fraccionamiento).
+      No se afirma dolo sin soporte documental.
+    </p>
+    <h3>Materialidad operativa</h3>
+    <ul class="bullets">
+      <li>Contratos / pagos ≥ <strong>$5,000,000 MXN</strong>: revisión siempre.</li>
+      <li>Adjudicaciones directas ≥ <strong>$1,000,000 MXN</strong>: muestra.</li>
+      <li>Proveedor con ≥ <strong>3 contratos</strong> o ≥ <strong>5%</strong> del monto del rubro.</li>
+      <li>Outliers estadísticos (percentil 95+ en sueldos, montos o frecuencias).</li>
+    </ul>
+    <h3>Universo y estado de evidencia</h3>
+    <div class="scroll">
+    <div class="agil-scroll"><table class="agil-cards">
+      <thead><tr><th>Orden</th><th>Procedimiento</th><th>Formato PNT</th><th class="num">Registros</th><th>Estado</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Orden">1</td><td data-label="Procedimiento">PA-01 Contratos + padrón</td><td data-label="Formato PNT">59413 / 51234</td><td class="num" data-label="Registros">197 / 8</td><td data-label="Estado">DISPONIBLE · analizado</td></tr>
+        <tr><td data-label="Orden">2</td><td data-label="Procedimiento">PA-02 Honorarios</td><td data-label="Formato PNT">51038</td><td class="num" data-label="Registros">4,680</td><td data-label="Estado">DISPONIBLE · analizado</td></tr>
+        <tr><td data-label="Orden">3</td><td data-label="Procedimiento">PA-03 Permisos/concesiones</td><td data-label="Formato PNT">51180</td><td class="num" data-label="Registros">703</td><td data-label="Estado">DISPONIBLE · analizado</td></tr>
+        <tr><td data-label="Orden">4</td><td data-label="Procedimiento">PA-04 Sueldos + tabulador</td><td data-label="Formato PNT">50993 / 58230</td><td class="num" data-label="Registros">4,502 / 0</td><td data-label="Estado">DISPONIBLE · analizado</td></tr>
+        <tr><td data-label="Orden">5</td><td data-label="Procedimiento">PA-05 Programas + beneficiarias</td><td data-label="Formato PNT">51652 / 51658</td><td class="num" data-label="Registros">32 / 32</td><td data-label="Estado">DISPONIBLE · verificar completitud</td></tr>
+        <tr><td data-label="Orden">6</td><td data-label="Procedimiento">PA-06 Publicidad oficial</td><td data-label="Formato PNT">51164</td><td class="num" data-label="Registros">9</td><td data-label="Estado">DISPONIBLE · analizado</td></tr>
+        <tr><td data-label="Orden">7</td><td data-label="Procedimiento">PA-07 Cruces transversales</td><td data-label="Formato PNT">Varios + 51118</td><td class="num" data-label="Registros">—</td><td data-label="Estado">Ejecutado · con PA-03/06 y sanciones</td></tr>
+        <tr><td data-label="Orden">8</td><td data-label="Procedimiento">PA-08 Calidad SIPOT</td><td data-label="Formato PNT">Metadatos</td><td class="num" data-label="Registros">—</td><td data-label="Estado">Reportado</td></tr>
+      </tbody>
+    </table></div>
+    </div>
+
+    <div class="proc" id="proc-pa01">
+      <h3><span class="tag">PA-01</span> Contratos de obras, bienes y servicios + padrón</h3>
+      <p><strong>Propósito:</strong> adjudicaciones, montos, proveedores recurrentes, fraccionamiento, urgencias.</p>
+      <p><strong>Pruebas:</strong> deduplicar por contrato; distribución por procedimiento; ranking RFC; AD materiales; fraccionamiento; cruce con padrón; concentración; muestra de hipervínculos.</p>
+      <p><strong>Banderas rojas:</strong> alta AD; recurrencia por área; RFC reciente + monto alto; ganador ausente del padrón; objetos genéricos con montos altos.</p>
+    </div>
+    <div class="proc" id="proc-pa02">
+      <h3><span class="tag">PA-02</span> Contratos por honorarios</h3>
+      <p><strong>Propósito:</strong> personal paralelo a la nómina, posibles duplicidades, renovaciones sin concurso.</p>
+      <p><strong>Pruebas:</strong> población y montos; múltiples contratos; renovaciones; cruce onomástico con PA-04; concentración por área; montos atípicos.</p>
+      <p><strong>Banderas rojas:</strong> misma persona en nómina y honorarios; objeto idéntico a plaza; renovación automática sin evaluación.</p>
+    </div>
+    <div class="proc" id="proc-pa03">
+      <h3><span class="tag">PA-03</span> Concesiones, licencias, permisos y autorizaciones</h3>
+      <p><strong>Propósito:</strong> riesgo de tráfico de influencias, omisiones o tratos preferenciales.</p>
+      <p><strong>Pruebas:</strong> volumen por tipo; titulares recurrentes; campos críticos vacíos; cruce con proveedores (PA-01).</p>
+      <p><strong>Banderas rojas:</strong> concentración de beneficiarios; permisos a proveedores recurrentes; omisiones de RFC/fundamento/hipervínculo.</p>
+    </div>
+    <div class="proc" id="proc-pa04">
+      <h3><span class="tag">PA-04</span> Sueldos / remuneraciones</h3>
+      <p><strong>Propósito:</strong> outliers salariales e inconsistencias con tabulador; alimentar cruces con honorarios.</p>
+      <p><strong>Pruebas:</strong> no leer 33k en bruto; percentiles; puestos/áreas; neto vs bruto; cruce con PA-02; tabulador.</p>
+      <p><strong>Banderas rojas:</strong> percepciones fuera de tabulador; doble percepción; cambios abruptos entre trimestres.</p>
+    </div>
+    <div class="proc" id="proc-pa05">
+      <h3><span class="tag">PA-05</span> Programas sociales y padrón de beneficiarias</h3>
+      <p><strong>Propósito:</strong> riesgo de clientelismo: beneficiarios repetidos o vinculados a personal.</p>
+      <p><strong>Pruebas:</strong> unicidad; criterios publicados; cruce con nómina/honorarios; programas sin padrón.</p>
+      <p><strong>Banderas rojas:</strong> duplicados; coincidencia con personal interno; programas sin padrón.</p>
+    </div>
+    <div class="proc" id="proc-pa06">
+      <h3><span class="tag">PA-06</span> Publicidad oficial</h3>
+      <p><strong>Propósito:</strong> gasto discrecional y proveedores «amigables» de comunicación.</p>
+      <p><strong>Pruebas:</strong> proveedores/medios/contratos; concentración; cruce con PA-01.</p>
+      <p><strong>Banderas rojas:</strong> proveedor recurrente sin competencia aparente; conceptos vagos; traslape con contratos generales.</p>
+    </div>
+    <div class="proc" id="proc-pa07">
+      <h3><span class="tag">PA-07</span> Cruces transversales</h3>
+      <p><strong>Propósito:</strong> detectar redes y dobles beneficios entre obligaciones.</p>
+      <p><strong>Cruces mínimos:</strong> proveedores ↔ honorarios/nómina; proveedores ↔ beneficiarias; proveedores ↔ permisos; publicidad ↔ contratos.</p>
+    </div>
+    <div class="proc" id="proc-pa08">
+      <h3><span class="tag">PA-08</span> Calidad e integridad SIPOT</h3>
+      <p><strong>Propósito:</strong> evaluar si la publicación impide la fiscalización.</p>
+      <p><strong>Pruebas:</strong> % vacíos/«NO APLICA»; hipervínculos; inflación por republicación; inconsistencias entre formatos.</p>
+    </div>
+  </section>
+
+<section id="pa01" class="wrap" style="max-width:var(--wide);padding-top:0;">
+    <h2>5. Detalle PA-01 — Contratos y padrón</h2>
+    <div class="kpis">
+      <div class="kpi"><span class="v">197</span><span class="l">Contratos únicos</span></div>
+      <div class="kpi"><span class="v">$604,030,643</span><span class="l">Monto deduplicado</span></div>
+      <div class="kpi"><span class="v">44.7%</span><span class="l">% contratos AD</span></div>
+      <div class="kpi"><span class="v">104</span><span class="l">Ganadores fuera del padrón</span></div>
+    </div>
+    <div class="chart-grid two">
+      <div class="chart-card">
+        <h3>Monto por tipo de procedimiento</h3>
+        <p class="caption">Contratos únicos · MXN con IVA</p>
+        <div class="chart-wrap"><canvas id="chartTipo"></canvas></div>
+      </div>
+      <div class="chart-card">
+        <h3>Monto por materia</h3>
+        <p class="caption">Obra pública concentra el mayor gasto</p>
+        <div class="chart-wrap"><canvas id="chartMateria"></canvas></div>
+      </div>
+    </div>
+    <div class="chart-card">
+      <h3>Top 8 proveedores por monto (RFC)</h3>
+      <div class="chart-wrap" style="height:320px"><canvas id="chartTop"></canvas></div>
+    </div>
+    <h3>Áreas contratantes</h3>
+    <div class="scroll"><div class="agil-scroll"><table class="agil-cards">
+      <thead><tr><th>Área</th><th class="num">Contratos</th><th class="num">Monto</th><th class="num">%</th></tr></thead>
+      <tbody><tr><td data-label="Área">Dirección General de Obras y Desarrollo Urbano</td><td class="num" data-label="Contratos">67</td><td class="num" data-label="Monto">$371,976,332</td><td class="num" data-label="%">61.6%</td></tr>
+<tr><td data-label="Área">UNIDAD DEPARTAMENTAL DE ADQUISICIONES</td><td class="num" data-label="Contratos">130</td><td class="num" data-label="Monto">$232,054,311</td><td class="num" data-label="%">38.4%</td></tr></tbody>
+    </table></div></div>
+    <h3>Contratos de mayor monto</h3>
+    <div class="scroll"><div class="agil-scroll"><table class="agil-cards">
+      <thead><tr><th class="num">Monto</th><th>Tipo</th><th>Proveedor</th><th>Objeto</th><th>Contrato</th></tr></thead>
+      <tbody><tr><td class="num" data-label="Monto">$32,123,692</td><td data-label="Tipo">Licitación pública</td><td data-label="Proveedor">KALCHIVA CONSTRUCCIONES S A DE C V</td><td data-label="Objeto">Rehabilitación de la infraestructura de la red de drenaje en las colonias Moctezuma 2a. Se</td><td data-label="Contrato"><code>AVC/DGODU/LP/032/2025</code></td></tr>
+<tr><td class="num" data-label="Monto">$29,735,507</td><td data-label="Tipo">Adjudicación directa</td><td data-label="Proveedor">MANUFACTURERA DE REACTORES S A DE C V</td><td data-label="Objeto">PUNTO LUZ CONFORMADO POR UNA LUMINARIA LED PARA ALUMBRADO PUBLICO CON UNA POTENCIA  DE 100</td><td data-label="Contrato"><code>AVC/DGA/113/2025</code></td></tr>
+<tr><td class="num" data-label="Monto">$22,889,606</td><td data-label="Tipo">Licitación pública</td><td data-label="Proveedor">JOSUE RUBEN CASTILLO GUTIERREZ</td><td data-label="Objeto">Rehabilitación de la infraestructura de la red de drenaje en las colonias, Alvaro -bregón </td><td data-label="Contrato"><code>AVC/DGODU/LP/064/2025</code></td></tr>
+<tr><td class="num" data-label="Monto">$18,998,344</td><td data-label="Tipo">Licitación pública</td><td data-label="Proveedor">GAKIDA ARQUITECTURA S A DE C V</td><td data-label="Objeto">Rehabilitación y mantenimiento de infraestructura pública (Carpeta asfáltica en vialidades</td><td data-label="Contrato"><code>AVC/DGODU/LP/043/2025</code></td></tr>
+<tr><td class="num" data-label="Monto">$16,452,956</td><td data-label="Tipo">Licitación pública</td><td data-label="Proveedor">PEGUT CONSTRUCCIONES S A DE C V</td><td data-label="Objeto">Rehabilitación de Espacios Públicos en las colonias, Cuchilla Pantitlán (17-016), Miguel H</td><td data-label="Contrato"><code>AVC/DGODU/LP/066/2025</code></td></tr>
+<tr><td class="num" data-label="Monto">$15,456,864</td><td data-label="Tipo">Licitación pública</td><td data-label="Proveedor">ESTUDIOS Y PROYECTOS GOCHI S A DE C V</td><td data-label="Objeto">Rehabilitación y mantenimiento de infraestructura pública (Infraestructura Edificios Públi</td><td data-label="Contrato"><code>AVC/DGODU/LP/021/2025</code></td></tr>
+<tr><td class="num" data-label="Monto">$15,000,000</td><td data-label="Tipo">Adjudicación directa</td><td data-label="Proveedor">PERSONA FISICA</td><td data-label="Objeto">SERVICIO INTEGRAL ARTISTICO, DE VIDEO PROYECCION Y DE PIROTECNIA PARA LA CELEBRACION DEL "</td><td data-label="Contrato"><code>AVC/DGA/067/2025</code></td></tr>
+<tr><td class="num" data-label="Monto">$14,549,355</td><td data-label="Tipo">Licitación pública</td><td data-label="Proveedor">EAMSA INGENIERÍA Y CONSTRUCCIÓN S A DE C</td><td data-label="Objeto">Rehabilitación de la infraestructura de la red de agua potable en la colonia Jardín Balbue</td><td data-label="Contrato"><code>AVC/DGODU/LP/031/2025</code></td></tr></tbody>
+    </table></div></div>
+    <h3>Muestra de adjudicaciones directas ≥ $1 M</h3>
+    <div class="scroll"><div class="agil-scroll"><table class="agil-cards">
+      <thead><tr><th class="num">Monto</th><th>Proveedor</th><th>Objeto</th><th>Contrato</th></tr></thead>
+      <tbody><tr><td class="num" data-label="Monto">$29,735,507</td><td data-label="Proveedor">MANUFACTURERA DE REACTORES S A DE C V</td><td data-label="Objeto">PUNTO LUZ CONFORMADO POR UNA LUMINARIA LED PARA ALUMBRADO PUBLICO CON UNA POTENCIA  DE 100</td><td data-label="Contrato"><code>AVC/DGA/113/2025</code></td></tr>
+<tr><td class="num" data-label="Monto">$15,000,000</td><td data-label="Proveedor">PERSONA FISICA</td><td data-label="Objeto">SERVICIO INTEGRAL ARTISTICO, DE VIDEO PROYECCION Y DE PIROTECNIA PARA LA CELEBRACION DEL "</td><td data-label="Contrato"><code>AVC/DGA/067/2025</code></td></tr>
+<tr><td class="num" data-label="Monto">$12,982,309</td><td data-label="Proveedor">PERSONA FISICA</td><td data-label="Objeto">SERVICIO DE COLOCACION Y SUMINISTRO DE SISTEMA INTEGRAL DE SEGURIDAD VC</td><td data-label="Contrato"><code>AVC/DGA/116/2025</code></td></tr>
+<tr><td class="num" data-label="Monto">$11,625,148</td><td data-label="Proveedor">GRUPO TAYRONA 4A S A DE C V</td><td data-label="Objeto">PUNTO LUZ CONFORMADO POR UNA LUMINARIA LED PARA ALUMBRADO PUBLICO CON UNA POTENCIA  DE 100</td><td data-label="Contrato"><code>AVC/DGA/114/2025</code></td></tr>
+<tr><td class="num" data-label="Monto">$8,100,000</td><td data-label="Proveedor">PERSONA FISICA</td><td data-label="Objeto">ADQUISICION DE VARA DE PERLILLA DE CORTE RECIENTE DE 1.20 A 1.40 MTS. EN ESTADO TERMINO ME</td><td data-label="Contrato"><code>AVC/DGA/004/2025</code></td></tr>
+<tr><td class="num" data-label="Monto">$7,580,568</td><td data-label="Proveedor">RHAMNOSE S A DE C V</td><td data-label="Objeto">ADQUISICION DE MATERIAL ELECTRICO Y ELECTRONICO</td><td data-label="Contrato"><code>AVC/DGA/015/2025</code></td></tr>
+<tr><td class="num" data-label="Monto">$7,125,000</td><td data-label="Proveedor">CONSTRUCCIONES PEHUALLI S A DE C V</td><td data-label="Objeto">Rehabilitación y mantenimiento de infraestructura pública (Sistema de Drenaje en las colon</td><td data-label="Contrato"><code>AVC/DGODU/AD/052/2025</code></td></tr>
+<tr><td class="num" data-label="Monto">$7,015,192</td><td data-label="Proveedor">SUMINISTROS GFG S A DE C V</td><td data-label="Objeto">ADQUISICION DE MATERIAL ELECTRICO Y ELECTRONICO</td><td data-label="Contrato"><code>AVC/DGA/016/2025</code></td></tr>
+<tr><td class="num" data-label="Monto">$6,998,400</td><td data-label="Proveedor">PERSONA FISICA</td><td data-label="Objeto">ADQUISICION DE DESPENSAS PARA CUMPLIR CON EL PROGRAMA SOCIAL "ENTREGA DE DESPENSAS PARA TU</td><td data-label="Contrato"><code>AVC/DGA/041/2025</code></td></tr>
+<tr><td class="num" data-label="Monto">$4,500,000</td><td data-label="Proveedor">OPERADORA DE SERVICIOS MEDICOS ML S A DE</td><td data-label="Objeto">SERVICIO MEDICO INTEGRAL PARA LLEVAR A CABO LA ACCION SOICAL "ATENCION EN  LA UNIDAD DE SA</td><td data-label="Contrato"><code>AVC/DGA/018/2025</code></td></tr></tbody>
+    </table></div></div>
+    <h3>Top proveedores</h3>
+    <div class="scroll"><div class="agil-scroll"><table class="agil-cards">
+      <thead><tr><th>#</th><th>Proveedor</th><th>RFC</th><th class="num">N</th><th class="num">Monto</th></tr></thead>
+      <tbody><tr><td class="num" data-label="#">1</td><td data-label="Proveedor">KALCHIVA CONSTRUCCIONES S A DE C V</td><td data-label="RFC"><code>KCO2007304F1</code></td><td class="num" data-label="N">2</td><td class="num" data-label="Monto">$41,600,833</td></tr>
+<tr><td class="num" data-label="#">2</td><td data-label="Proveedor">MANUFACTURERA DE REACTORES S A DE C V</td><td data-label="RFC"><code>MRE620606989</code></td><td class="num" data-label="N">1</td><td class="num" data-label="Monto">$29,735,507</td></tr>
+<tr><td class="num" data-label="#">3</td><td data-label="Proveedor">SUPERVISIÓN Y CONSTRUCCIÓN YAEM S A DE C V</td><td data-label="RFC"><code>SCY210528E60</code></td><td class="num" data-label="N">3</td><td class="num" data-label="Monto">$28,439,375</td></tr>
+<tr><td class="num" data-label="#">4</td><td data-label="Proveedor">EAMSA INGENIERÍA Y CONSTRUCCIÓN S A DE C V</td><td data-label="RFC"><code>EIC233227GB9</code></td><td class="num" data-label="N">2</td><td class="num" data-label="Monto">$24,048,722</td></tr>
+<tr><td class="num" data-label="#">5</td><td data-label="Proveedor">CONSTRUCTORA GROPIUSCDMX S A DE C V</td><td data-label="RFC"><code>CGR180713BU1</code></td><td class="num" data-label="N">2</td><td class="num" data-label="Monto">$23,896,029</td></tr>
+<tr><td class="num" data-label="#">6</td><td data-label="Proveedor">JOSUE RUBEN CASTILLO GUTIERREZ</td><td data-label="RFC"><code>CAGJ670502HP9</code></td><td class="num" data-label="N">1</td><td class="num" data-label="Monto">$22,889,606</td></tr>
+<tr><td class="num" data-label="#">7</td><td data-label="Proveedor">TREE ARROW S A DE C V</td><td data-label="RFC"><code>TAR160510792</code></td><td class="num" data-label="N">2</td><td class="num" data-label="Monto">$21,692,403</td></tr>
+<tr><td class="num" data-label="#">8</td><td data-label="Proveedor">PYC PAVIMENTOS Y CONSTRUCCIONES S A DE C V</td><td data-label="RFC"><code>PPY0902125BA</code></td><td class="num" data-label="N">2</td><td class="num" data-label="Monto">$21,240,108</td></tr>
+<tr><td class="num" data-label="#">9</td><td data-label="Proveedor">GAKIDA ARQUITECTURA S A DE C V</td><td data-label="RFC"><code>GAR250325DA4</code></td><td class="num" data-label="N">1</td><td class="num" data-label="Monto">$18,998,344</td></tr>
+<tr><td class="num" data-label="#">10</td><td data-label="Proveedor">BEREK CONSTRUCCIONES S A DE C V</td><td data-label="RFC"><code>BCO190222MH4</code></td><td class="num" data-label="N">2</td><td class="num" data-label="Monto">$17,852,525</td></tr>
+<tr><td class="num" data-label="#">11</td><td data-label="Proveedor">PERSONA FISICA</td><td data-label="RFC"><code>LOLM830411B10</code></td><td class="num" data-label="N">3</td><td class="num" data-label="Monto">$17,473,811</td></tr>
+<tr><td class="num" data-label="#">12</td><td data-label="Proveedor">ESTUDIOS Y PROYECTOS GOCHI S A DE C V</td><td data-label="RFC"><code>EPG210708799</code></td><td class="num" data-label="N">2</td><td class="num" data-label="Monto">$16,950,488</td></tr></tbody>
+    </table></div></div>
+    <h3>Ganadores sin RFC en padrón</h3>
+    <div class="scroll"><div class="agil-scroll"><table class="agil-cards">
+      <thead><tr><th>Proveedor</th><th>RFC</th><th class="num">N</th><th class="num">Monto</th></tr></thead>
+      <tbody><tr><td data-label="Proveedor">KALCHIVA CONSTRUCCIONES S A DE C V</td><td data-label="RFC"><code>KCO2007304F1</code></td><td class="num" data-label="N">2</td><td class="num" data-label="Monto">$41,600,833</td></tr>
+<tr><td data-label="Proveedor">MANUFACTURERA DE REACTORES S A DE C V</td><td data-label="RFC"><code>MRE620606989</code></td><td class="num" data-label="N">1</td><td class="num" data-label="Monto">$29,735,507</td></tr>
+<tr><td data-label="Proveedor">SUPERVISIÓN Y CONSTRUCCIÓN YAEM S A DE C V</td><td data-label="RFC"><code>SCY210528E60</code></td><td class="num" data-label="N">3</td><td class="num" data-label="Monto">$28,439,375</td></tr>
+<tr><td data-label="Proveedor">EAMSA INGENIERÍA Y CONSTRUCCIÓN S A DE C V</td><td data-label="RFC"><code>EIC233227GB9</code></td><td class="num" data-label="N">2</td><td class="num" data-label="Monto">$24,048,722</td></tr>
+<tr><td data-label="Proveedor">CONSTRUCTORA GROPIUSCDMX S A DE C V</td><td data-label="RFC"><code>CGR180713BU1</code></td><td class="num" data-label="N">2</td><td class="num" data-label="Monto">$23,896,029</td></tr>
+<tr><td data-label="Proveedor">JOSUE RUBEN CASTILLO GUTIERREZ</td><td data-label="RFC"><code>CAGJ670502HP9</code></td><td class="num" data-label="N">1</td><td class="num" data-label="Monto">$22,889,606</td></tr>
+<tr><td data-label="Proveedor">TREE ARROW S A DE C V</td><td data-label="RFC"><code>TAR160510792</code></td><td class="num" data-label="N">2</td><td class="num" data-label="Monto">$21,692,403</td></tr>
+<tr><td data-label="Proveedor">PYC PAVIMENTOS Y CONSTRUCCIONES S A DE C V</td><td data-label="RFC"><code>PPY0902125BA</code></td><td class="num" data-label="N">2</td><td class="num" data-label="Monto">$21,240,108</td></tr>
+<tr><td data-label="Proveedor">GAKIDA ARQUITECTURA S A DE C V</td><td data-label="RFC"><code>GAR250325DA4</code></td><td class="num" data-label="N">1</td><td class="num" data-label="Monto">$18,998,344</td></tr>
+<tr><td data-label="Proveedor">BEREK CONSTRUCCIONES S A DE C V</td><td data-label="RFC"><code>BCO190222MH4</code></td><td class="num" data-label="N">2</td><td class="num" data-label="Monto">$17,852,525</td></tr>
+<tr><td data-label="Proveedor">PERSONA FISICA</td><td data-label="RFC"><code>LOLM830411B10</code></td><td class="num" data-label="N">3</td><td class="num" data-label="Monto">$17,473,811</td></tr>
+<tr><td data-label="Proveedor">ESTUDIOS Y PROYECTOS GOCHI S A DE C V</td><td data-label="RFC"><code>EPG210708799</code></td><td class="num" data-label="N">2</td><td class="num" data-label="Monto">$16,950,488</td></tr></tbody>
+    </table></div></div>
+    <p class="note">Hallazgos de este procedimiento consolidados en la <a href="#hallazgos">sección 2</a>.</p>
+  </section>
+
+<section id="pa02">
+    <h2>6. Detalle PA-02 — Honorarios</h2>
+    <div class="kpis">
+      <div class="kpi"><span class="v">58</span><span class="l">Personas únicas</span></div>
+      <div class="kpi"><span class="v">58</span><span class="l">Contratos únicos</span></div>
+      <div class="kpi"><span class="v">$5,221,804</span><span class="l">Monto bruto deduplicado</span></div>
+      <div class="kpi"><span class="v">40</span><span class="l">Personas con ≥2 contratos</span></div>
+    </div>
+    <p>
+      Filas brutas: 4,680 (factor ≈ 4.64× por republicación).
+      Tipo dominante: servicios profesionales por honorarios asimilados a salarios.
+      Mediana bruta por contrato: $4,724.
+    </p>
+    <div class="chart-grid two">
+      <div class="chart-card">
+        <h3>Filas / tipo de contratación</h3>
+        <div class="chart-wrap"><canvas id="chartHon"></canvas></div>
+      </div>
+    </div>
+    <h3>Top personas por monto bruto</h3>
+    <div class="scroll"><div class="agil-scroll"><table class="agil-cards">
+      <thead><tr><th>Persona</th><th class="num">Contratos</th><th class="num">Bruto</th><th class="num">Neto</th><th>Servicio</th></tr></thead>
+      <tbody><tr><td data-label="Persona">ALEMANIA DAMIAN GALLARDO</td><td class="num" data-label="Contratos">2</td><td class="num" data-label="Bruto">$37,400</td><td class="num" data-label="Neto">$32,747</td><td data-label="Servicio">ASISTE PROFESIONALMENTE CON SUS SERVICIOS,  EN LA COORDINACION DE ATLE</td></tr>
+<tr><td data-label="Persona">GIBRAN ANDRES GIOVANINI SANCHEZ</td><td class="num" data-label="Contratos">1</td><td class="num" data-label="Bruto">$23,800</td><td class="num" data-label="Neto">$20,384</td><td data-label="Servicio">ASISTE, TECNICAMENTE COMO METODOLOGO GENERAL , EN LA PLANIFICACION DE </td></tr>
+<tr><td data-label="Persona">DULCE MARIA SANTIAGO REYES</td><td class="num" data-label="Contratos">1</td><td class="num" data-label="Bruto">$23,800</td><td class="num" data-label="Neto">$20,384</td><td data-label="Servicio">ASISTE, TECNICAMENTE COMO METODOLOGO GENERAL , EN LA PLANIFICACION DE </td></tr>
+<tr><td data-label="Persona">JUDITH VERENICE VASSALLO RAMOS</td><td class="num" data-label="Contratos">1</td><td class="num" data-label="Bruto">$23,800</td><td class="num" data-label="Neto">$20,384</td><td data-label="Servicio">ASISTE, TECNICAMENTE COMO METODOLOGO GENERAL , EN LA PLANIFICACION DE </td></tr>
+<tr><td data-label="Persona">LIZ ALINNE CABALLERO JUAREZ</td><td class="num" data-label="Contratos">1</td><td class="num" data-label="Bruto">$23,800</td><td class="num" data-label="Neto">$20,384</td><td data-label="Servicio">APOYA CON SUS SERVICIOS EN PROCESOS DE TRANSPARENCIA Y ACCESO A LA INF</td></tr>
+<tr><td data-label="Persona">LUIS FERNANDO NAVA VARGAS</td><td class="num" data-label="Contratos">1</td><td class="num" data-label="Bruto">$23,800</td><td class="num" data-label="Neto">$20,384</td><td data-label="Servicio">APOYAR CON SUS SERVICIOS EN LOS PROCESOS DE ASESORIA JURIDICA EN LAS M</td></tr>
+<tr><td data-label="Persona">JAZMIN VIRIDIANA OSORIO MARQUEZ</td><td class="num" data-label="Contratos">1</td><td class="num" data-label="Bruto">$23,800</td><td class="num" data-label="Neto">$20,384</td><td data-label="Servicio">APOYA EN LA COORDINACIÓN ENTRE  BASE PLATA CON LOS SECTORES DE LA POLI</td></tr>
+<tr><td data-label="Persona">YESSIKA LIZBETH LAZO TENORIO</td><td class="num" data-label="Contratos">1</td><td class="num" data-label="Bruto">$23,800</td><td class="num" data-label="Neto">$20,384</td><td data-label="Servicio">APOYA EN LA COORDINACIÓN ENTRE  BASE PLATA CON LOS SECTORES DE LA POLI</td></tr>
+<tr><td data-label="Persona">JORGE ALBERTO BRETADO ARZATE</td><td class="num" data-label="Contratos">1</td><td class="num" data-label="Bruto">$23,800</td><td class="num" data-label="Neto">$20,384</td><td data-label="Servicio">APOYA EN LA COORDINACIÓN ENTRE LOS MODULOS DE ATENCIÓN DE PARTICIPACIÓ</td></tr>
+<tr><td data-label="Persona">MARIA DE LOS ANGELES ZAVALA RAMOS</td><td class="num" data-label="Contratos">1</td><td class="num" data-label="Bruto">$21,300</td><td class="num" data-label="Neto">$18,418</td><td data-label="Servicio">ASISTE, TECNICAMENTE COMO METODOLOGO, EN LA PLANIFICACION DE COMPETENC</td></tr>
+<tr><td data-label="Persona">KAREN LIZBET SANCHEZ BERNAL</td><td class="num" data-label="Contratos">1</td><td class="num" data-label="Bruto">$21,300</td><td class="num" data-label="Neto">$18,418</td><td data-label="Servicio">APOYA CON SUS SERVICIOS EN PROCESOS CONTABLES, FINANCIEROS Y PRESUPUES</td></tr>
+<tr><td data-label="Persona">ROMELIA EUGENIA VAZQUEZ VAZQUEZ</td><td class="num" data-label="Contratos">1</td><td class="num" data-label="Bruto">$21,300</td><td class="num" data-label="Neto">$18,418</td><td data-label="Servicio">APOYA CON SUS SERVICIOS EN LOS PROCESOS DE ADQUISICION, ARRENDAMIENTO </td></tr></tbody>
+    </table></div></div>
+    <h3>Personas con múltiples contratos</h3>
+    <div class="scroll"><div class="agil-scroll"><table class="agil-cards">
+      <thead><tr><th>Persona</th><th class="num">Contratos</th><th class="num">Filas</th><th class="num">Bruto</th></tr></thead>
+      <tbody><tr><td data-label="Persona">SARA MARIA VILLALBA ROMERO</td><td class="num" data-label="Contratos">3</td><td class="num" data-label="Filas">6</td><td class="num" data-label="Bruto">$16,644</td></tr>
+<tr><td data-label="Persona">NANCY VANESSA MENDEZ CASTILLO</td><td class="num" data-label="Contratos">3</td><td class="num" data-label="Filas">7</td><td class="num" data-label="Bruto">$13,245</td></tr>
+<tr><td data-label="Persona">JUAN JOSE GONZALEZ RICO</td><td class="num" data-label="Contratos">3</td><td class="num" data-label="Filas">5</td><td class="num" data-label="Bruto">$10,464</td></tr>
+<tr><td data-label="Persona">ALEMANIA DAMIAN GALLARDO</td><td class="num" data-label="Contratos">2</td><td class="num" data-label="Filas">6</td><td class="num" data-label="Bruto">$37,400</td></tr>
+<tr><td data-label="Persona">YEMY CEDILLO BURGOS</td><td class="num" data-label="Contratos">2</td><td class="num" data-label="Filas">7</td><td class="num" data-label="Bruto">$11,920</td></tr>
+<tr><td data-label="Persona">ALEXIS DAVID TORRES SERNA</td><td class="num" data-label="Contratos">2</td><td class="num" data-label="Filas">5</td><td class="num" data-label="Bruto">$11,920</td></tr>
+<tr><td data-label="Persona">JOSE LUIS ROJAS DIAZ</td><td class="num" data-label="Contratos">2</td><td class="num" data-label="Filas">6</td><td class="num" data-label="Bruto">$11,611</td></tr>
+<tr><td data-label="Persona">VICTOR HERNANDEZ MORENO</td><td class="num" data-label="Contratos">2</td><td class="num" data-label="Filas">5</td><td class="num" data-label="Bruto">$11,302</td></tr>
+<tr><td data-label="Persona">ADRIANA GUADALUPE RAMIREZ REYES</td><td class="num" data-label="Contratos">2</td><td class="num" data-label="Filas">7</td><td class="num" data-label="Bruto">$11,302</td></tr>
+<tr><td data-label="Persona">MIGUEL ANGEL BECERRIL BAEZA</td><td class="num" data-label="Contratos">2</td><td class="num" data-label="Filas">4</td><td class="num" data-label="Bruto">$10,684</td></tr>
+<tr><td data-label="Persona">LUIS ROBERTO MENDOZA CARRILLO</td><td class="num" data-label="Contratos">2</td><td class="num" data-label="Filas">5</td><td class="num" data-label="Bruto">$10,684</td></tr>
+<tr><td data-label="Persona">DANIEL RAMIREZ REYES</td><td class="num" data-label="Contratos">2</td><td class="num" data-label="Filas">7</td><td class="num" data-label="Bruto">$10,066</td></tr></tbody>
+    </table></div></div>
+    <p class="note">Hallazgos de este procedimiento consolidados en la <a href="#hallazgos">sección 2</a>.</p>
+  </section>
+
+  
+<section id="pa03">
+    <h2>7. Detalle PA-03 — Permisos y concesiones</h2>
+    <div class="kpis">
+      <div class="kpi"><span class="v">703</span><span class="l">Actos publicados</span></div>
+      <div class="kpi"><span class="v">15</span><span class="l">Titulares únicos</span></div>
+      <div class="kpi"><span class="v">6</span><span class="l">Titulares con ≥5 actos</span></div>
+      <div class="kpi"><span class="v">0.0%</span><span class="l">Sin titular identificable</span></div>
+    </div>
+    <div class="chart-grid two">
+      <div class="chart-card">
+        <h3>Distribución por tipo de acto</h3>
+        <div class="chart-wrap"><canvas id="chartPerm"></canvas></div>
+      </div>
+    </div>
+    <h3>Por tipo de acto jurídico</h3>
+    <div class="scroll"><div class="agil-scroll"><table class="agil-cards">
+      <thead><tr><th>Tipo</th><th class="num">N</th><th class="num">%</th></tr></thead>
+      <tbody><tr><td data-label="Tipo">Autorización</td><td class="num" data-label="N">268</td><td class="num" data-label="%">38.1%</td></tr>
+<tr><td data-label="Tipo">Permiso</td><td class="num" data-label="N">249</td><td class="num" data-label="%">35.4%</td></tr>
+<tr><td data-label="Tipo">Concesión</td><td class="num" data-label="N">176</td><td class="num" data-label="%">25.0%</td></tr>
+<tr><td data-label="Tipo">Licencia</td><td class="num" data-label="N">10</td><td class="num" data-label="%">1.4%</td></tr></tbody>
+    </table></div></div>
+    <h3>Titulares recurrentes (≥5 actos)</h3>
+    <div class="scroll"><div class="agil-scroll"><table class="agil-cards">
+      <thead><tr><th>Titular</th><th class="num">N</th><th>Tipos</th><th>Objetos frecuentes</th></tr></thead>
+      <tbody><tr><td data-label="Titular">PERSONA FISICA</td><td class="num" data-label="N">339</td><td data-label="Tipos">Permiso:249, Autorización:46, Concesión:39</td><td data-label="Objetos frecuentes">CUMPLEAÑOS; Espacio para el Aprovechamiento de Bienes de Dominio Público</td></tr>
+<tr><td data-label="Titular">PERSONA FISCA</td><td class="num" data-label="N">120</td><td data-label="Tipos">Autorización:120</td><td data-label="Objetos frecuentes">Ley para la Celebración de Espectaculos Públicos en el Distr; CUMPLEAÑOS</td></tr>
+<tr><td data-label="Titular">PERSONA FÍSICA</td><td class="num" data-label="N">74</td><td data-label="Tipos">Autorización:50, Concesión:24</td><td data-label="Objetos frecuentes">Espectáculo Público; Espacio para el Aprovechamiento de Bienes de Dominio Público</td></tr>
+<tr><td data-label="Titular">NO</td><td class="num" data-label="N">61</td><td data-label="Tipos">Concesión:61</td><td data-label="Objetos frecuentes">Espacio para el Aprovechamiento de Bienes de Dominio Público; SIN OBJETO</td></tr>
+<tr><td data-label="Titular">PERSONA FISÍCA</td><td class="num" data-label="N">52</td><td data-label="Tipos">Concesión:52</td><td data-label="Objetos frecuentes">Espacio para el Aprovechamiento de Bienes de Dominio Público</td></tr>
+<tr><td data-label="Titular">ES PERSONA FÍSICA</td><td class="num" data-label="N">45</td><td data-label="Tipos">Autorización:45</td><td data-label="Objetos frecuentes">Evento Familiar</td></tr></tbody>
+    </table></div></div>
+    <p class="note">Hallazgos de este procedimiento consolidados en la <a href="#hallazgos">sección 2</a>.</p>
+  </section>
+
+  
+<section id="pa04">
+    <h2>8. Detalle PA-04 — Sueldos / remuneraciones</h2>
+    <div class="kpis">
+      <div class="kpi"><span class="v">4,502</span><span class="l">Filas publicadas</span></div>
+      <div class="kpi"><span class="v">0</span><span class="l">Personas únicas</span></div>
+      <div class="kpi"><span class="v">$0</span><span class="l">Bruto mensual p95</span></div>
+      <div class="kpi"><span class="v">$0</span><span class="l">Bruto mensual máximo</span></div>
+    </div>
+    <p>
+      Mediana bruta mensual: $0.
+      Filas con neto &gt; bruto: —.
+      Tabulador (58230): 0 filas / 0 hipervínculos (sin montos tabulares en el JSON).
+    </p>
+    <h3>Outliers (bruto ≥ p95)</h3>
+    <div class="scroll"><div class="agil-scroll"><table class="agil-cards">
+      <thead><tr><th>Persona</th><th class="num">Bruto máx.</th><th class="num">Neto máx.</th><th>Puesto</th><th>Área</th></tr></thead>
+      <tbody></tbody>
+    </table></div></div>
+    <h3>Puestos más frecuentes (filas)</h3>
+    <div class="scroll"><div class="agil-scroll"><table>
+      <thead><tr><th>Puesto</th><th class="num">Filas</th></tr></thead>
+      <tbody></tbody>
+    </table></div></div>
+    <p class="note">Hallazgos de este procedimiento consolidados en la <a href="#hallazgos">sección 2</a>.</p>
+  </section>
+
+  
+<section id="pa05">
+    <h2>9. Detalle PA-05 — Programas sociales</h2>
+    <div class="kpis">
+      <div class="kpi"><span class="v">11</span><span class="l">Programas únicos</span></div>
+      <div class="kpi"><span class="v">0</span><span class="l">Beneficiarias únicas</span></div>
+      <div class="kpi"><span class="v">0</span><span class="l">Nombres repetidos</span></div>
+      <div class="kpi"><span class="v">$31,649,738</span><span class="l">Presupuesto ejercido (suma)</span></div>
+    </div>
+    <p class="note">
+      La búsqueda pública apuntaba ≈— filas de programas;
+      el archivo trae 32. Se documenta como I-D de integridad.
+    </p>
+    <h3>Programas publicados</h3>
+    <div class="scroll"><div class="agil-scroll"><table class="agil-cards">
+      <thead><tr><th>Programa</th><th>Tipo</th><th class="num">Ejercido</th><th class="num">Pob. est.</th><th>Criterios</th></tr></thead>
+      <tbody><tr><td data-label="Programa">No se genero información</td><td data-label="Tipo">Programas de servicios</td><td class="num" data-label="Ejercido">$0</td><td class="num" data-label="Pob. est.">—</td><td data-label="Criterios">Sí</td></tr>
+<tr><td data-label="Programa">Sembrando Servidores de Venustiano Carranza (Servi</td><td data-label="Tipo">Programas de transferencia</td><td class="num" data-label="Ejercido">$1,666,000</td><td class="num" data-label="Pob. est.">238</td><td data-label="Criterios">Sí</td></tr>
+<tr><td data-label="Programa">"Bienestar pára la Alimentación yAtención para los</td><td data-label="Tipo">Programas de subsidio</td><td class="num" data-label="Ejercido">$222,438</td><td class="num" data-label="Pob. est.">25</td><td data-label="Criterios">Sí</td></tr>
+<tr><td data-label="Programa">"Bienestar para la alimentación y Atención de la I</td><td data-label="Tipo">Programas de subsidio</td><td class="num" data-label="Ejercido">$1,850,780</td><td class="num" data-label="Pob. est.">1,400</td><td data-label="Criterios">Sí</td></tr>
+<tr><td data-label="Programa">"Bienestar para la Atención y Alimentación a Perso</td><td data-label="Tipo">Programas de subsidio</td><td class="num" data-label="Ejercido">$86,320</td><td class="num" data-label="Pob. est.">70</td><td data-label="Criterios">Sí</td></tr>
+<tr><td data-label="Programa">"Apoyo para el Bienestar de las Mujeres Emprendedo</td><td data-label="Tipo">Programas de subsidio</td><td class="num" data-label="Ejercido">$10,000,000</td><td class="num" data-label="Pob. est.">4,000</td><td data-label="Criterios">Sí</td></tr>
+<tr><td data-label="Programa">“Apoyo para el Bienestar de las Personas Mayores F</td><td data-label="Tipo">Programas de subsidio</td><td class="num" data-label="Ejercido">$12,500,000</td><td class="num" data-label="Pob. est.">5,000</td><td data-label="Criterios">Sí</td></tr>
+<tr><td data-label="Programa">“Apoyo para el Bienestar de la población de la Div</td><td data-label="Tipo">Programas de subsidio</td><td class="num" data-label="Ejercido">$500,000</td><td class="num" data-label="Pob. est.">200</td><td data-label="Criterios">Sí</td></tr>
+<tr><td data-label="Programa">“Entrega de Despensas para tu Bienestar Familiar"</td><td data-label="Tipo">Programas de subsidio</td><td class="num" data-label="Ejercido">$3,499,200</td><td class="num" data-label="Pob. est.">2,187</td><td data-label="Criterios">Sí</td></tr>
+<tr><td data-label="Programa">"Experiencia Joven para el Bienestar"</td><td data-label="Tipo">Programas de subsidio</td><td class="num" data-label="Ejercido">$1,250,000</td><td class="num" data-label="Pob. est.">500</td><td data-label="Criterios">Sí</td></tr>
+<tr><td data-label="Programa">"Apoyo para el Bienestar y Capacitación Laboral a </td><td data-label="Tipo">Programas de subsidio</td><td class="num" data-label="Ejercido">$75,000</td><td class="num" data-label="Pob. est.">30</td><td data-label="Criterios">Sí</td></tr></tbody>
+    </table></div></div>
+    <h3>Beneficiarias con apariciones repetidas</h3>
+    <div class="scroll"><div class="agil-scroll"><table>
+      <thead><tr><th>Persona</th><th class="num">Apariciones</th></tr></thead>
+      <tbody></tbody>
+    </table></div></div>
+    <p class="note">Hallazgos de este procedimiento consolidados en la <a href="#hallazgos">sección 2</a>.</p>
+  </section>
+
+  
+<section id="pa06">
+    <h2>10. Detalle PA-06 — Publicidad oficial</h2>
+    <div class="kpis">
+      <div class="kpi"><span class="v">9</span><span class="l">Filas de difusión</span></div>
+      <div class="kpi"><span class="v">0</span><span class="l">Contratos únicos</span></div>
+      <div class="kpi"><span class="v">1</span><span class="l">Proveedores</span></div>
+      <div class="kpi"><span class="v">$0</span><span class="l">∑ presupuesto asignado (contratos)</span></div>
+    </div>
+    <div class="chart-grid two">
+      <div class="chart-card">
+        <h3>Filas por tipo de medio</h3>
+        <div class="chart-wrap"><canvas id="chartPub"></canvas></div>
+      </div>
+    </div>
+    <h3>Contratos de publicidad (por filas)</h3>
+    <div class="scroll"><div class="agil-scroll"><table class="agil-cards">
+      <thead><tr><th>Contrato</th><th>Proveedor</th><th class="num">Filas</th><th class="num">Presup. asignado</th></tr></thead>
+      <tbody></tbody>
+    </table></div></div>
+    <h3>Proveedores</h3>
+    <div class="scroll"><div class="agil-scroll"><table class="agil-cards">
+      <thead><tr><th>Proveedor</th><th class="num">Filas</th><th class="num">Contratos</th><th class="num">Presup. asignado</th></tr></thead>
+      <tbody><tr><td data-label="Proveedor">SIN PROVEEDOR</td><td class="num" data-label="Filas">9</td><td class="num" data-label="Contratos">0</td><td class="num" data-label="Presup. asignado">$0</td></tr></tbody>
+    </table></div></div>
+    <p class="note">Hallazgos de este procedimiento consolidados en la <a href="#hallazgos">sección 2</a>.</p>
+  </section>
+
+  
+<section id="pa07">
+    <h2>11. Detalle PA-07 — Cruces transversales</h2>
+    <div class="kpis">
+      <div class="kpi"><span class="v">0</span><span class="l">Honorarios ∩ nómina</span></div>
+      <div class="kpi"><span class="v">0</span><span class="l">Beneficiarias ∩ nómina</span></div>
+      <div class="kpi"><span class="v">0</span><span class="l">Contratos pub. ∩ PA-01</span></div>
+      <div class="kpi"><span class="v">5</span><span class="l">Sanciones 51118</span></div>
+    </div>
+    <h3>Nombres en honorarios y en nómina (coincidencia exacta)</h3>
+    <div class="scroll"><div class="agil-scroll"><table>
+      <thead><tr><th>Persona</th></tr></thead>
+      <tbody></tbody>
+    </table></div></div>
+    <h3>Beneficiarias con nombre en nómina</h3>
+    <div class="scroll"><div class="agil-scroll"><table>
+      <thead><tr><th>Persona</th></tr></thead>
+      <tbody><tr><td>Ninguna coincidencia exacta en la muestra parseada</td></tr></tbody>
+    </table></div></div>
+    <h3>Contratos de publicidad presentes en PA-01</h3>
+    <div class="scroll"><div class="agil-scroll"><table class="agil-cards">
+      <thead><tr><th>Contrato</th><th>Proveedor (PA-01)</th><th class="num">Monto PA-01</th></tr></thead>
+      <tbody></tbody>
+    </table></div></div>
+    <h3>Sanciones administrativas (51118) cruzadas con honorarios / nómina / proveedores</h3>
+    <div class="scroll"><div class="agil-scroll"><table class="agil-cards">
+      <thead><tr><th>Persona</th><th>Tipo de sanción</th><th>Área</th><th>Universo</th></tr></thead>
+      <tbody><tr><td colspan="4">Sin coincidencias exactas de nombre</td></tr></tbody>
+    </table></div></div>
+    <p class="note">
+      Las coincidencias onomásticas son <em>indicios</em>: pueden existir homonimias.
+      Se requiere RFC, periodos y expediente para confirmar doble percepción o conflicto.
+    </p>
+    <p class="note">Hallazgos de este procedimiento consolidados en la <a href="#hallazgos">sección 2</a>.</p>
+  </section>
+
+  
+<section id="pa08">
+    <h2>12. Detalle PA-08 — Calidad de datos</h2>
+    <div class="scroll"><div class="agil-scroll"><table class="agil-cards">
+      <thead><tr><th>PA</th><th class="num">Filas</th><th class="num">Unidades</th><th class="num">Inflación</th><th>Nota</th></tr></thead>
+      <tbody><tr><td data-label="PA">PA-01</td><td class="num" data-label="Filas">197</td><td class="num" data-label="Unidades">197</td><td data-label="Inflación">1.00×</td><td data-label="Nota">Deduplicar por número de contrato</td></tr>
+<tr><td data-label="PA">PA-02</td><td class="num" data-label="Filas">4,680</td><td class="num" data-label="Unidades">1,008</td><td data-label="Inflación">4.64×</td><td data-label="Nota">Republicación trimestral de honorarios</td></tr>
+<tr><td data-label="PA">PA-03</td><td class="num" data-label="Filas">703</td><td class="num" data-label="Unidades">677</td><td data-label="Inflación">—</td><td data-label="Nota">0.0% sin titular; 9.0% sin monto</td></tr>
+<tr><td data-label="PA">PA-04</td><td class="num" data-label="Filas">0</td><td class="num" data-label="Unidades">0</td><td data-label="Inflación">—</td><td data-label="Nota">Tabulador solo como hipervínculo</td></tr>
+<tr><td data-label="PA">PA-05</td><td class="num" data-label="Filas">32</td><td class="num" data-label="Unidades">11</td><td data-label="Inflación">—</td><td data-label="Nota">Busqueda≈—; padron 0 personas</td></tr>
+<tr><td data-label="PA">PA-06</td><td class="num" data-label="Filas">9</td><td class="num" data-label="Unidades">0</td><td data-label="Inflación">—</td><td data-label="Nota">Campos anidados de proveedor/presupuesto/contrato</td></tr></tbody>
+    </table></div></div>
+    <p class="note">Hallazgos de este procedimiento consolidados en la <a href="#hallazgos">sección 2</a>.</p>
+  </section>
+
+  
+<section id="osint">
+    <h2>13. Detalle OSINT por RFC — Listas SAT y web</h2>
+    <p class="lead">
+      Se consultaron <strong>todas</strong> las empresas con RFC de contratos
+      (102 RFC; monto cubierto $587,436,927)
+      contra un índice público de las Listas 69 y 69-B del SAT, más banderas internas
+      (RFC joven, fuera de padrón, materialidad, recurrencia) y notas de riesgo.
+    </p>
+    <div class="kpis">
+      <div class="kpi"><span class="v">0</span><span class="l">Hits Lista 69-B (EFOS)</span></div>
+      <div class="kpi"><span class="v">2</span><span class="l">Hits Lista 69</span></div>
+      <div class="kpi"><span class="v">18</span><span class="l">RFC ≥ 2020</span></div>
+      <div class="kpi"><span class="v">19</span><span class="l">Fuera de padrón (cruce PA-01)</span></div>
+    </div>
+    <p class="note">
+      Fuente índice: efoscheck.mx (no es constancia oficial). Verificar en el
+      <a href="https://www.sat.gob.mx/consultas/operaciones/66-69b" target="_blank" rel="noopener">portal SAT</a>
+      antes de elevar un hallazgo. Ausencia en 69-B <em>no</em> descarta irregularidades de contratación.
+      Errores de consulta: 2.
+    </p>
+    <h3>Prioritarios por score de riesgo (top 25)</h3>
+    <div class="scroll"><div class="agil-scroll"><table class="agil-cards">
+      <thead><tr><th class="num">Score</th><th>RFC</th><th>Proveedor</th><th class="num">Monto</th><th class="num">N</th><th class="num">Año RFC</th><th>Banderas</th><th>Lista/web</th></tr></thead>
+      <tbody><tr><td class="num" data-label="Score">82</td><td data-label="RFC"><code>SCY210528E60</code></td><td data-label="Proveedor">SUPERVISIÓN Y CONSTRUCCIÓN YAEM S A DE C</td><td class="num" data-label="Monto">$28,439,375</td><td class="num" data-label="N">3</td><td class="num" data-label="Año RFC">2021</td><td data-label="Banderas">fuera_padron, rfc_joven, material_5m, recurrente</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">76</td><td data-label="RFC"><code>ICO210506TP8</code></td><td data-label="Proveedor">INNOVACIONES CONTINENTALES S A DE C V</td><td class="num" data-label="Monto">$10,912,036</td><td class="num" data-label="N">3</td><td class="num" data-label="Año RFC">2021</td><td data-label="Banderas">fuera_padron, rfc_joven, material_5m, recurrente</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">72</td><td data-label="RFC"><code>KCO2007304F1</code></td><td data-label="Proveedor">KALCHIVA CONSTRUCCIONES S A DE C V</td><td class="num" data-label="Monto">$41,600,833</td><td class="num" data-label="N">2</td><td class="num" data-label="Año RFC">2020</td><td data-label="Banderas">fuera_padron, rfc_joven, material_5m</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">72</td><td data-label="RFC"><code>EIC233227GB9</code></td><td data-label="Proveedor">EAMSA INGENIERÍA Y CONSTRUCCIÓN S A DE C</td><td class="num" data-label="Monto">$24,048,722</td><td class="num" data-label="N">2</td><td class="num" data-label="Año RFC">2023</td><td data-label="Banderas">fuera_padron, rfc_joven, material_5m</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">66</td><td data-label="RFC"><code>GAR250325DA4</code></td><td data-label="Proveedor">GAKIDA ARQUITECTURA S A DE C V</td><td class="num" data-label="Monto">$18,998,344</td><td class="num" data-label="N">1</td><td class="num" data-label="Año RFC">2025</td><td data-label="Banderas">fuera_padron, rfc_joven, material_5m</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">66</td><td data-label="RFC"><code>EPG210708799</code></td><td data-label="Proveedor">ESTUDIOS Y PROYECTOS GOCHI S A DE C V</td><td class="num" data-label="Monto">$16,950,488</td><td class="num" data-label="N">2</td><td class="num" data-label="Año RFC">2021</td><td data-label="Banderas">fuera_padron, rfc_joven, material_5m</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">66</td><td data-label="RFC"><code>GTA2201115F2</code></td><td data-label="Proveedor">GRUPO TAYRONA 4A S A DE C V</td><td class="num" data-label="Monto">$16,722,790</td><td class="num" data-label="N">2</td><td class="num" data-label="Año RFC">2022</td><td data-label="Banderas">fuera_padron, rfc_joven, material_5m</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">66</td><td data-label="RFC"><code>CJI250325KC6</code></td><td data-label="Proveedor">COMERCIALIZADORA JOYA ING S A DE C V</td><td class="num" data-label="Monto">$11,919,627</td><td class="num" data-label="N">1</td><td class="num" data-label="Año RFC">2025</td><td data-label="Banderas">fuera_padron, rfc_joven, material_5m</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">57</td><td data-label="RFC"><code>MRE620606989</code></td><td data-label="Proveedor">MANUFACTURERA DE REACTORES S A DE C V</td><td class="num" data-label="Monto">$29,735,507</td><td class="num" data-label="N">1</td><td class="num" data-label="Año RFC">1962</td><td data-label="Banderas">fuera_padron, material_5m, solo_ad</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">56</td><td data-label="RFC"><code>RHA230420GL6</code></td><td data-label="Proveedor">RHAMNOSE S A DE C V</td><td class="num" data-label="Monto">$7,580,568</td><td class="num" data-label="N">1</td><td class="num" data-label="Año RFC">2023</td><td data-label="Banderas">rfc_joven, material_5m, solo_ad</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">51</td><td data-label="RFC"><code>LOLM830411B10</code></td><td data-label="Proveedor">PERSONA FISICA</td><td class="num" data-label="Monto">$17,473,811</td><td class="num" data-label="N">3</td><td class="num" data-label="Año RFC">1983</td><td data-label="Banderas">fuera_padron, material_5m, recurrente</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">51</td><td data-label="RFC"><code>GAEG620401A86</code></td><td data-label="Proveedor">PERSONA FISICA</td><td class="num" data-label="Monto">$15,000,000</td><td class="num" data-label="N">3</td><td class="num" data-label="Año RFC">1962</td><td data-label="Banderas">fuera_padron, material_5m, recurrente</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">47</td><td data-label="RFC"><code>CGR180713BU1</code></td><td data-label="Proveedor">CONSTRUCTORA GROPIUSCDMX S A DE C V</td><td class="num" data-label="Monto">$23,896,029</td><td class="num" data-label="N">2</td><td class="num" data-label="Año RFC">2018</td><td data-label="Banderas">fuera_padron, material_5m</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">47</td><td data-label="RFC"><code>CAGJ670502HP9</code></td><td data-label="Proveedor">JOSUE RUBEN CASTILLO GUTIERREZ</td><td class="num" data-label="Monto">$22,889,606</td><td class="num" data-label="N">1</td><td class="num" data-label="Año RFC">1967</td><td data-label="Banderas">fuera_padron, material_5m</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">47</td><td data-label="RFC"><code>TAR160510792</code></td><td data-label="Proveedor">TREE ARROW S A DE C V</td><td class="num" data-label="Monto">$21,692,403</td><td class="num" data-label="N">2</td><td class="num" data-label="Año RFC">2016</td><td data-label="Banderas">fuera_padron, material_5m</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">47</td><td data-label="RFC"><code>PPY0902125BA</code></td><td data-label="Proveedor">PYC PAVIMENTOS Y CONSTRUCCIONES S A DE C</td><td class="num" data-label="Monto">$21,240,108</td><td class="num" data-label="N">2</td><td class="num" data-label="Año RFC">2009</td><td data-label="Banderas">fuera_padron, material_5m</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">46</td><td data-label="RFC"><code>JAY230215SK0</code></td><td data-label="Proveedor">JAYOL S A DE C V</td><td class="num" data-label="Monto">$9,689,117</td><td class="num" data-label="N">1</td><td class="num" data-label="Año RFC">2023</td><td data-label="Banderas">rfc_joven, material_5m</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">46</td><td data-label="RFC"><code>CPA241030IT2</code></td><td data-label="Proveedor">CORPORATIVO PUNTO DE APOYO S A DE C V</td><td class="num" data-label="Monto">$8,656,748</td><td class="num" data-label="N">2</td><td class="num" data-label="Año RFC">2024</td><td data-label="Banderas">rfc_joven, material_5m</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">45</td><td data-label="RFC"><code>RDD220321P25</code></td><td data-label="Proveedor">RENNOVA DECORACIÓN Y DISEÑO S A S DE C V</td><td class="num" data-label="Monto">$1,596,520</td><td class="num" data-label="N">3</td><td class="num" data-label="Año RFC">2022</td><td data-label="Banderas">rfc_joven, recurrente, solo_ad</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">41</td><td data-label="RFC"><code>BCO190222MH4</code></td><td data-label="Proveedor">BEREK CONSTRUCCIONES S A DE C V</td><td class="num" data-label="Monto">$17,852,525</td><td class="num" data-label="N">2</td><td class="num" data-label="Año RFC">2019</td><td data-label="Banderas">fuera_padron, material_5m</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">41</td><td data-label="RFC"><code>PCO031003J34</code></td><td data-label="Proveedor">PEGUT CONSTRUCCIONES S A DE C V</td><td class="num" data-label="Monto">$16,452,956</td><td class="num" data-label="N">1</td><td class="num" data-label="Año RFC">2003</td><td data-label="Banderas">fuera_padron, material_5m</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">41</td><td data-label="RFC"><code>GOPH6309176S5</code></td><td data-label="Proveedor">PERSONA FISICA</td><td class="num" data-label="Monto">$12,741,125</td><td class="num" data-label="N">2</td><td class="num" data-label="Año RFC">1963</td><td data-label="Banderas">fuera_padron, material_5m</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">41</td><td data-label="RFC"><code>CRR111220HU3</code></td><td data-label="Proveedor">CONSTRUCCIONES Y REMODELACIONES RAMIREZ </td><td class="num" data-label="Monto">$10,806,220</td><td class="num" data-label="N">2</td><td class="num" data-label="Año RFC">2011</td><td data-label="Banderas">fuera_padron, material_5m</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">35</td><td data-label="RFC"><code>SAR220311B66</code></td><td data-label="Proveedor">SAGRO S A DE C V</td><td class="num" data-label="Monto">$1,999,910</td><td class="num" data-label="N">1</td><td class="num" data-label="Año RFC">2022</td><td data-label="Banderas">rfc_joven, solo_ad</td><td data-label="Lista/web"></td></tr>
+<tr><td class="num" data-label="Score">35</td><td data-label="RFC"><code>CDM210113962</code></td><td data-label="Proveedor">CONSTRUCTORA Y DESARROLLADORA MEGANA S A</td><td class="num" data-label="Monto">$500,000</td><td class="num" data-label="N">1</td><td class="num" data-label="Año RFC">2021</td><td data-label="Banderas">rfc_joven, solo_ad</td><td data-label="Lista/web"></td></tr></tbody>
+    </table></div></div>
+    <h3>RFC jóvenes (≥2020) con monto ≥ $1 M</h3>
+    <div class="scroll"><div class="agil-scroll"><table class="agil-cards">
+      <thead><tr><th class="num">Año</th><th>RFC</th><th>Proveedor</th><th class="num">Monto</th><th class="num">Contratos</th></tr></thead>
+      <tbody><tr><td class="num" data-label="Año">2020</td><td data-label="RFC"><code>KCO2007304F1</code></td><td data-label="Proveedor">KALCHIVA CONSTRUCCIONES S A DE C V</td><td class="num" data-label="Monto">$41,600,833</td><td class="num" data-label="Contratos">2</td></tr>
+<tr><td class="num" data-label="Año">2021</td><td data-label="RFC"><code>SCY210528E60</code></td><td data-label="Proveedor">SUPERVISIÓN Y CONSTRUCCIÓN YAEM S A DE C V</td><td class="num" data-label="Monto">$28,439,375</td><td class="num" data-label="Contratos">3</td></tr>
+<tr><td class="num" data-label="Año">2023</td><td data-label="RFC"><code>EIC233227GB9</code></td><td data-label="Proveedor">EAMSA INGENIERÍA Y CONSTRUCCIÓN S A DE C V</td><td class="num" data-label="Monto">$24,048,722</td><td class="num" data-label="Contratos">2</td></tr>
+<tr><td class="num" data-label="Año">2025</td><td data-label="RFC"><code>GAR250325DA4</code></td><td data-label="Proveedor">GAKIDA ARQUITECTURA S A DE C V</td><td class="num" data-label="Monto">$18,998,344</td><td class="num" data-label="Contratos">1</td></tr>
+<tr><td class="num" data-label="Año">2021</td><td data-label="RFC"><code>EPG210708799</code></td><td data-label="Proveedor">ESTUDIOS Y PROYECTOS GOCHI S A DE C V</td><td class="num" data-label="Monto">$16,950,488</td><td class="num" data-label="Contratos">2</td></tr>
+<tr><td class="num" data-label="Año">2022</td><td data-label="RFC"><code>GTA2201115F2</code></td><td data-label="Proveedor">GRUPO TAYRONA 4A S A DE C V</td><td class="num" data-label="Monto">$16,722,790</td><td class="num" data-label="Contratos">2</td></tr>
+<tr><td class="num" data-label="Año">2025</td><td data-label="RFC"><code>CJI250325KC6</code></td><td data-label="Proveedor">COMERCIALIZADORA JOYA ING S A DE C V</td><td class="num" data-label="Monto">$11,919,627</td><td class="num" data-label="Contratos">1</td></tr>
+<tr><td class="num" data-label="Año">2021</td><td data-label="RFC"><code>ICO210506TP8</code></td><td data-label="Proveedor">INNOVACIONES CONTINENTALES S A DE C V</td><td class="num" data-label="Monto">$10,912,036</td><td class="num" data-label="Contratos">3</td></tr>
+<tr><td class="num" data-label="Año">2023</td><td data-label="RFC"><code>JAY230215SK0</code></td><td data-label="Proveedor">JAYOL S A DE C V</td><td class="num" data-label="Monto">$9,689,117</td><td class="num" data-label="Contratos">1</td></tr>
+<tr><td class="num" data-label="Año">2024</td><td data-label="RFC"><code>CPA241030IT2</code></td><td data-label="Proveedor">CORPORATIVO PUNTO DE APOYO S A DE C V</td><td class="num" data-label="Monto">$8,656,748</td><td class="num" data-label="Contratos">2</td></tr>
+<tr><td class="num" data-label="Año">2023</td><td data-label="RFC"><code>RHA230420GL6</code></td><td data-label="Proveedor">RHAMNOSE S A DE C V</td><td class="num" data-label="Monto">$7,580,568</td><td class="num" data-label="Contratos">1</td></tr>
+<tr><td class="num" data-label="Año">2022</td><td data-label="RFC"><code>SAR220311B66</code></td><td data-label="Proveedor">SAGRO S A DE C V</td><td class="num" data-label="Monto">$1,999,910</td><td class="num" data-label="Contratos">1</td></tr>
+<tr><td class="num" data-label="Año">2022</td><td data-label="RFC"><code>RDD220321P25</code></td><td data-label="Proveedor">RENNOVA DECORACIÓN Y DISEÑO S A S DE C V</td><td class="num" data-label="Monto">$1,596,520</td><td class="num" data-label="Contratos">3</td></tr>
+<tr><td class="num" data-label="Año">2021</td><td data-label="RFC"><code>MMA211109UH9</code></td><td data-label="Proveedor">MEEB METODOS ADMINISTRATIVOS S A DE C V</td><td class="num" data-label="Monto">$1,576,560</td><td class="num" data-label="Contratos">1</td></tr></tbody>
+    </table></div></div>
+    <h3>Lista 69 (otros supuestos SAT)</h3>
+    <div class="scroll"><div class="agil-scroll"><table class="agil-cards">
+      <thead><tr><th>RFC</th><th>Proveedor</th><th class="num">Monto</th><th>Supuestos</th></tr></thead>
+      <tbody><tr><td data-label="RFC"><code>HEJR830917LB9</code></td><td data-label="Proveedor">PERSONA FISICA</td><td class="num" data-label="Monto">$599,862</td><td data-label="Supuestos">Reducción de multas (Art. 74)</td></tr>
+<tr><td data-label="RFC"><code>CCO110708932</code></td><td data-label="Proveedor">CATOMSI CONSTRUYE S A DE C V</td><td class="num" data-label="Monto">$450,000</td><td data-label="Supuestos">Cancelados, Reducción de multas (Art. 74)</td></tr></tbody>
+    </table></div></div>
+    <p class="note">
+      Listado completo: <code>analisis/resumenes/analisis_osint_rfc_resumen.json</code>.
+      Verificación con registros públicos.
+    </p>
+    <p class="note">Hallazgos OSINT consolidados en la <a href="#hallazgos">sección 2</a>.</p>
+  </section>
+
+  
+<section id="limitaciones">
+    <h2>14. Limitaciones y evidencia aún faltante</h2>
+    <ul class="bullets">
+      <li>No se revisó el contenido de PDF de contratos, fallos, facturas ni avances físicos/financieros.</li>
+      <li>OSINT 69/69-B usa índice público (efoscheck); confirmar en portal SAT.</li>
+      <li>Tabulador salarial solo como hipervínculo (58230); no hay tabla de montos en el JSON.</li>
+      <li>Sin declaraciones patrimoniales ni directorio formal de servidoras/es públicos para cruce de conflicto de interés.</li>
+      <li>Programas sociales: posible descarga incompleta frente al conteo de la búsqueda pública.</li>
+      <li>Montos de publicidad: campos anidados ambiguos; se usó presupuesto asignado por contrato y cruce con PA-01.</li>
+    </ul>
+    <h3>Solicitudes de refuerzo</h3>
+    <ul class="bullets">
+      <li><strong>Alta:</strong> PDFs de los 10 contratos de mayor monto y AD ≥ $5 M.</li>
+      <li><strong>Alta:</strong> expediente de las 0 personas honorarios∩nómina (periodos, RFC, productos).</li>
+      <li><strong>Media:</strong> tabulador en archivo tabular; re-descarga completa de programas (51652) si existen más filas.</li>
+      <li><strong>Media:</strong> declaraciones patrimoniales / padrón de personas que usan recursos públicos.</li>
+    </ul>
+    <p class="note">Elaboración propia a partir de los registros públicos.</p>
+  </section>
+
+  
+<section id="glosario">
+    <h2>15. Glosario breve</h2>
+    <dl class="glossary">
+      <dt>Adjudicación directa</dt>
+      <dd>Procedimiento sin licitación abierta; mayor discrecionalidad.</dd>
+      <dt>Deduplicación</dt>
+      <dd>Eliminar republicaciones/filas repetidas para no inflar montos o conteos.</dd>
+      <dt>RFC</dt>
+      <dd>Registro Federal de Contribuyentes; llave para identificar proveedores.</dd>
+      <dt>Hallazgo H-A / H-B / H-C / I-D</dt>
+      <dd>Alto riesgo; observación relevante; nota de mejora; inconcluso por falta de evidencia.</dd>
+      <dt>Outlier</dt>
+      <dd>Valor atípico respecto de la distribución observada (p. ej. percentil 95+).</dd>
+    </dl>
+  </section>
+
+  
+  <p class="note">Elaboración propia. Fuente: PLATAFORMA NACIONAL DE TRANSPARENCIA.</p>
+  <p class="footer">Informe preliminar · 2026-09-05 · CMX - Alcaldia Registro Agrario Nacional (RAN) · Ejercicio 2025 · Fuente: PLATAFORMA NACIONAL DE TRANSPARENCIA</p>
+</div>
+<script>
+const DATA = {"tipo_labels": ["Licitación pública", "Adjudicación directa", "Invitación a cuando menos tres personas"], "tipo_values": [339283802.3299999, 144255235.29000002, 120491605.33999999], "mat_labels": ["Obra pública", "Adquisiciones", "Servicios", "Arrendamientos"], "mat_values": [371976332.2999999, 161918088.87, 69238961.78999999, 897260.0], "top_labels": ["KALCHIVA CONSTRUCCIONES S A DE C V", "MANUFACTURERA DE REACTORES S A DE C V", "SUPERVISIÓN Y CONSTRUCCIÓN YAEM S A DE C V", "EAMSA INGENIERÍA Y CONSTRUCCIÓN S A DE C V", "CONSTRUCTORA GROPIUSCDMX S A DE C V", "JOSUE RUBEN CASTILLO GUTIERREZ", "TREE ARROW S A DE C V", "PYC PAVIMENTOS Y CONSTRUCCIONES S A DE C V"], "top_values": [41600833.1, 29735506.82, 28439375.47, 24048722.08, 23896029.35, 22889606.0, 21692403.450000003, 21240108.43], "hon_tipo_labels": ["Servicios profesionales por honorarios asimilados a salarios"], "hon_tipo_values": [1008], "perm_labels": ["Autorización", "Permiso", "Concesión", "Licencia"], "perm_values": [268, 249, 176, 10], "pub_medio_labels": ["Medios impresos", "Otros servicios asociados", "Radio"], "pub_medio_values": [5, 3, 1]};
+const moneyTick = (v) => new Intl.NumberFormat('es-MX', {
+  style: 'currency', currency: 'MXN', notation: 'compact', maximumFractionDigits: 1
+}).format(v);
+const commonOptions = {
+  responsive: true,
+  maintainAspectRatio: false,
+  plugins: {
+    legend: { position: 'bottom', labels: { boxWidth: 12, font: { family: 'Source Sans 3' } } },
+    tooltip: {
+      callbacks: {
+        label: (ctx) => {
+          const v = ctx.parsed.y ?? ctx.parsed;
+          return `${ctx.label || ctx.dataset.label}: ${new Intl.NumberFormat('es-MX', {style:'currency', currency:'MXN', maximumFractionDigits:0}).format(v)}`;
+        }
+      }
+    }
+  }
+};
+
+new Chart(document.getElementById('chartTipo'), {
+  type: 'doughnut',
+  data: {
+    labels: DATA.tipo_labels,
+    datasets: [{ data: DATA.tipo_values, backgroundColor: ['#1f4b6e', '#c4922a', '#5c7a6e'], borderWidth: 0 }]
+  },
+  options: {
+    ...commonOptions,
+    plugins: {
+      ...commonOptions.plugins,
+      tooltip: {
+        callbacks: {
+          label: (ctx) => {
+            const total = ctx.dataset.data.reduce((a,b)=>a+b,0);
+            const v = ctx.parsed;
+            const p = total ? (100*v/total).toFixed(1) : 0;
+            return `${ctx.label}: ${new Intl.NumberFormat('es-MX', {style:'currency', currency:'MXN', maximumFractionDigits:0}).format(v)} (${p}%)`;
+          }
+        }
+      }
+    }
+  }
+});
+
+new Chart(document.getElementById('chartMateria'), {
+  type: 'bar',
+  data: {
+    labels: DATA.mat_labels,
+    datasets: [{ label: 'Monto (MXN)', data: DATA.mat_values, backgroundColor: '#c5a059', borderColor: '#9e7d3b', borderWidth: 1 }]
+  },
+  options: {
+    ...commonOptions,
+    indexAxis: 'y',
+    scales: {
+      x: { ticks: { callback: moneyTick }, grid: { color: '#ece7dc' } },
+      y: { grid: { display: false } }
+    },
+    plugins: { legend: { display: false }, tooltip: commonOptions.plugins.tooltip }
+  }
+});
+
+new Chart(document.getElementById('chartTop'), {
+  type: 'bar',
+  data: {
+    labels: DATA.top_labels,
+    datasets: [{ label: 'Monto (MXN)', data: DATA.top_values, backgroundColor: '#8a5a12' }]
+  },
+  options: {
+    ...commonOptions,
+    indexAxis: 'y',
+    scales: {
+      x: { ticks: { callback: moneyTick }, grid: { color: '#ece7dc' } },
+      y: { grid: { display: false } }
+    },
+    plugins: { legend: { display: false }, tooltip: commonOptions.plugins.tooltip }
+  }
+});
+
+new Chart(document.getElementById('chartHon'), {
+  type: 'doughnut',
+  data: {
+    labels: DATA.hon_tipo_labels,
+    datasets: [{ data: DATA.hon_tipo_values, backgroundColor: ['#1f4b6e', '#5c7a6e'], borderWidth: 0 }]
+  },
+  options: commonOptions
+});
+
+new Chart(document.getElementById('chartPerm'), {
+  type: 'doughnut',
+  data: {
+    labels: DATA.perm_labels,
+    datasets: [{ data: DATA.perm_values, backgroundColor: ['#8a5a12', '#1f4b6e', '#5c7a6e', '#8b2e2e'], borderWidth: 0 }]
+  },
+  options: commonOptions
+});
+
+new Chart(document.getElementById('chartPub'), {
+  type: 'doughnut',
+  data: {
+    labels: DATA.pub_medio_labels,
+    datasets: [{ data: DATA.pub_medio_values, backgroundColor: ['#1f4b6e', '#c4922a', '#5c7a6e'], borderWidth: 0 }]
+  },
+  options: commonOptions
+});
+</script>
+</body>
+</html>
